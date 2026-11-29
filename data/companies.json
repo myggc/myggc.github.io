@@ -425,27 +425,25 @@
       "legal": "Tensu Forge",
       "regId": "32-0875289",
       "city": "საზღვარგარეთ",
-      "founded": "2026-10-14",
+      "founded": 2025,
       "size": "3-5",
       "roles": [
         "developer"
       ],
-      "website": "https://tensuforge.com/",
+      "website": "https://tensuforge.com",
       "country": "US",
-      "email": "hello@tensuforge.com",
-      "contact": "",
+      "email": "tornike.jortsoft@gmail.com",
+      "contact": "თორნიკე ჯორთმენაძე",
       "about": "ვქმნით მაღალი ხარისხის მობილურ თამაშებს ჩამთრევი გეიმფლეით, დახვეწილი ვიზუალით და დასამახსოვრებელი გამოცდილებით. (ქართველებისგან შემდგარი გუნდი. რეგისტრირებულია ამერიკაში. )",
-      "aboutEn": "Georgian indie studio",
-      "logo": "https://play-lh.googleusercontent.com/_USX_5OWZb48JRA0KziwbD3M75OHBJCwacRRIDdMdduXFL_MgFfJeEIrcz1c4YDob1Gv",
+      "aboutEn": "We create high-quality mobile games with a focus on engaging gameplay, polished visuals, and memorable player experiences.",
+      "logo": "images/logos/tensu-forge.jpg?v=1790937518061",
       "links": {
-        "linkedin": "https://www.linkedin.com/company/tensu-forge",
-        "youtube": "https://www.youtube.com/channel/UCznWXFsrBx8PjwzCrkNHwNg",
-        "googleplay": "https://play.google.com/store/apps/dev?id=7197800272138867882"
+        "linkedin": "https://www.linkedin.com/company/tensu-forge/"
       },
       "verified": true,
       "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
+      "validated": "2026-10-02",
+      "created": "2026-10-02",
       "updated": "2026-11-29"
     },
     {
@@ -1073,37 +1071,6 @@
     },
     {
       "id": "luka-asatiani",
-      "kind": "solo",
-      "name": "NeBITula Games",
-      "legal": "Luka Asatiani",
-      "regId": "",
-      "city": "თბილისი",
-      "founded": 2000,
-      "size": "",
-      "roles": [
-        "developer",
-        "art",
-        "audio",
-        "porting"
-      ],
-      "website": "",
-      "country": "",
-      "email": "nebitula@gmail.com",
-      "contact": "",
-      "about": "NeBITula Games - ერთკაციანი გეიმდეველოპერული „სტუდია“. ყოველი ახალი თამაში - ახალი არტსტილი, ახალი მექანიკა და უამრავი ექსპერიმენტი.",
-      "aboutEn": "NeBITula Games is an independent one-person game studio exploring ideas, mechanics, and worlds across different genres and art styles. From small experimental games to larger adventures, every project is an opportunity to build something distinctive.",
-      "logo": "",
-      "links": {
-        "itch": "https://nebitula.itch.io"
-      },
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
-      "id": "luka-asatiani-2",
       "kind": "solo",
       "name": "NeBITula Games",
       "legal": "Luka Asatiani",

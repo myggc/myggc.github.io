@@ -4360,82 +4360,9 @@
       "updated": "2026-11-29"
     },
     {
-      "id": "cineruption-2",
-      "name": "Cineruption",
-      "studioId": "luka-asatiani-2",
-      "publisherId": "",
-      "status": "upcoming",
-      "releaseDate": "2026-11-15",
-      "year": 2026,
-      "mobile": false,
-      "genres": [
-        "puzzle",
-        "platformer"
-      ],
-      "platforms": [
-        "itch.io"
-      ],
-      "engine": "",
-      "price": "უფასო",
-      "langs": "",
-      "about": "Cut the film you're standing in. Splice lost scenes back. Save the Director's cut before it burns.",
-      "aboutEn": "",
-      "stores": {
-        "itch": "https://nebitula.itch.io/cineruption"
-      },
-      "art": {
-        "capsule": "https://img.itch.zone/aW1nLzMyMjc3MzI0LmpwZw==/original/5SMuOQ.jpg",
-        "hero": "https://img.itch.zone/aW1nLzMyMjc3MzI0LmpwZw==/original/5SMuOQ.jpg"
-      },
-      "localArt": "",
-      "source": "itch",
-      "parsedAt": "2026-11-20T14:49:36.725Z",
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
-      "id": "coalheart-2",
-      "name": "Coalheart",
-      "studioId": "luka-asatiani-2",
-      "publisherId": "",
-      "status": "released",
-      "releaseDate": "2026-10-23",
-      "year": 2026,
-      "mobile": false,
-      "genres": [
-        "puzzle"
-      ],
-      "platforms": [
-        "itch.io"
-      ],
-      "engine": "",
-      "price": "",
-      "langs": "",
-      "about": "A little coal creature carries fire through a torch-lit temple. Torches never refill, so every ember counts.",
-      "aboutEn": "",
-      "stores": {
-        "itch": "https://nebitula.itch.io/coalheart"
-      },
-      "art": {
-        "capsule": "https://img.itch.zone/aW1nLzMxMjQyMzI4LnBuZw==/original/%2FPMoG%2F.png",
-        "hero": "https://img.itch.zone/aW1nLzMxMjQyMzI4LnBuZw==/original/%2FPMoG%2F.png"
-      },
-      "localArt": "",
-      "source": "itch",
-      "parsedAt": "2026-11-20T14:49:36.725Z",
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
       "id": "rem-rush",
       "name": "REM Rush",
-      "studioId": "luka-asatiani-2",
+      "studioId": "luka-asatiani",
       "publisherId": "",
       "status": "upcoming",
       "releaseDate": "2026-10-31",
@@ -4471,7 +4398,7 @@
     {
       "id": "inklination",
       "name": "Inklination",
-      "studioId": "luka-asatiani-2",
+      "studioId": "luka-asatiani",
       "publisherId": "",
       "status": "upcoming",
       "releaseDate": "2026-11-29",
@@ -4507,7 +4434,7 @@
     {
       "id": "blotosis",
       "name": "BloTosis",
-      "studioId": "luka-asatiani-2",
+      "studioId": "luka-asatiani",
       "publisherId": "",
       "status": "upcoming",
       "releaseDate": "",
@@ -4544,7 +4471,7 @@
     {
       "id": "heliophobe",
       "name": "Heliophobe",
-      "studioId": "luka-asatiani-2",
+      "studioId": "luka-asatiani",
       "publisherId": "",
       "status": "upcoming",
       "releaseDate": "2026-11-03",
@@ -4580,7 +4507,7 @@
     {
       "id": "hourglass-rush",
       "name": "Hourglass Rush",
-      "studioId": "luka-asatiani-2",
+      "studioId": "luka-asatiani",
       "publisherId": "",
       "status": "upcoming",
       "releaseDate": "2026-10-31",
@@ -4616,7 +4543,7 @@
     {
       "id": "bishop-takes-all",
       "name": "Bishop Takes All",
-      "studioId": "luka-asatiani-2",
+      "studioId": "luka-asatiani",
       "publisherId": "",
       "status": "upcoming",
       "releaseDate": "",
@@ -4653,7 +4580,7 @@
     {
       "id": "zigzag-express",
       "name": "ZigZag Express",
-      "studioId": "luka-asatiani-2",
+      "studioId": "luka-asatiani",
       "publisherId": "",
       "status": "released",
       "releaseDate": "",
