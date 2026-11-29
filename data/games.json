@@ -4615,7 +4615,7 @@
     },
     {
       "id": "where-embers-stay",
-      "name": "Where-Embers-Stay",
+      "name": "Where Embers Stay",
       "studioId": "გიორგი-ასლამაზიშვილი",
       "publisherId": "",
       "status": "released",
@@ -4623,8 +4623,7 @@
       "year": 2026,
       "mobile": false,
       "genres": [
-        "simulation",
-        "adventure"
+        "survival"
       ],
       "platforms": [
         "App Store",
@@ -4634,7 +4633,7 @@
       "engine": "Godot",
       "price": "Free",
       "langs": "EN",
-      "about": "A fire to tend. A friend to find. A place to call home.\n\nStep into Where Embers Stay, a woodland survival adventure where every journey begins with a spark. Gather what you need, turn raw materials into useful tools, and build a camp that welcomes you back when the light fades.\n\nFollow Mira and Travis as they search for Lucky. Beyond the next trail lie new places to explore, supplies to discover, and small moments that make the wilderness feel like home.\n\nEXPLORE BEYOND THE FIRELIGHT\nTravel through connected landscapes, repair crossings, and find the resources that let you venture further. Prepare before you leave: the way out is only half the journey.\n\nBUILD A CAMP WORTH RETURNING TO\nCraft tools, upgrade equipment, and expand your camp with storage, cooking and workstations. Put each hard-earned resource to work and turn a simple clearing into your refuge.\n\nMAKE READY FOR THE NIGHT\nGather food, keep water close, and fuel the fire. Balance hunger, thirst and warmth as day turns to night. Out in the cold, a well-prepared camp makes all the difference.\n\nFIND YOUR WAY BACK TOGETHER\nFollow a story of companionship and perseverance with Mira, Travis and Lucky. Make room for more than survival: build a place to belong.\n\nNo account or sign-in is required. Progress is saved on your device. Optional rewarded ads offer gameplay benefits, including finishing crafting preparation; loading ads requires an internet connection.\n\nKeep the embers alive. Make this place your home.",
+      "about": "A 2.5D survival adventure. Craft, fish, and keep your fire alive through the cold night.",
       "aboutEn": "",
       "stores": {
         "appstore": "https://apps.apple.com/us/app/where-embers-stay/id6815169145",
@@ -4642,8 +4641,8 @@
         "web": "https://mrfisherstudio.com"
       },
       "art": {
-        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/63/2d/eb632ddb-99f3-2e8d-1209-2a9491866518/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-        "hero": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/72/38/28723817-f14a-05e5-2a95-75a1a2eaad8c/01-fishing.png/320x480bb.jpg",
+        "capsule": "https://img.itch.zone/aW1nLzMyMTE4MTc4LmpwZw==/original/90NEP7.jpg",
+        "hero": "https://img.itch.zone/aW1nLzMyMTE4MTc4LmpwZw==/original/90NEP7.jpg",
         "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/63/2d/eb632ddb-99f3-2e8d-1209-2a9491866518/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
         "shots": [
           "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/72/38/28723817-f14a-05e5-2a95-75a1a2eaad8c/01-fishing.png/320x480bb.jpg",
@@ -4655,8 +4654,8 @@
         ]
       },
       "localArt": "",
-      "source": "appstore",
-      "parsedAt": "2026-11-12T18:22:15.569Z",
+      "source": "itch",
+      "parsedAt": "2026-11-29T13:25:38.532Z",
       "verified": true,
       "active": true,
       "validated": "2026-11-29",
@@ -4669,7 +4668,7 @@
       "studioId": "tensu-forge",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "2026-11-03",
+      "releaseDate": "Nov 3, 2026",
       "year": 2026,
       "mobile": true,
       "genres": [
@@ -4693,7 +4692,7 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-11-11T09:02:50.423Z",
+      "parsedAt": "2026-11-29T13:25:39.853Z",
       "verified": true,
       "active": true,
       "validated": "2026-11-29",
