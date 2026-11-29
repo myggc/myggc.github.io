@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-11-07",
+  "updated": "2026-11-29",
   "items": [
     {
       "id": "madmoa",
@@ -18,7 +18,8 @@
         "porting",
         "outsourcing"
       ],
-      "website": "",
+      "website": "madmoa.com",
+      "country": "",
       "email": "info@madmoa.com",
       "contact": "",
       "about": "თამაშების დეველოპერული და აუთსორს კომპანია.",
@@ -38,7 +39,7 @@
       "active": true,
       "validated": "2026-09-06",
       "created": "2025-03-12",
-      "updated": "2026-09-06"
+      "updated": "2026-11-28"
     },
     {
       "id": "mtatsminda-studio",
@@ -1066,6 +1067,97 @@
       "validated": "2026-10-31",
       "created": "2026-10-31",
       "updated": "2026-10-31"
+    },
+    {
+      "id": "luka-asatiani",
+      "kind": "solo",
+      "name": "NeBITula Games",
+      "legal": "Luka Asatiani",
+      "regId": "",
+      "city": "თბილისი",
+      "founded": 2000,
+      "size": "",
+      "roles": [
+        "developer",
+        "art",
+        "audio",
+        "porting"
+      ],
+      "website": "",
+      "country": "",
+      "email": "nebitula@gmail.com",
+      "contact": "",
+      "about": "NeBITula Games - ერთკაციანი გეიმდეველოპერული „სტუდია“. ყოველი ახალი თამაში - ახალი არტსტილი, ახალი მექანიკა და უამრავი ექსპერიმენტი.",
+      "aboutEn": "NeBITula Games is an independent one-person game studio exploring ideas, mechanics, and worlds across different genres and art styles. From small experimental games to larger adventures, every project is an opportunity to build something distinctive.",
+      "logo": "",
+      "links": {
+        "itch": "https://nebitula.itch.io"
+      },
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "luka-asatiani-2",
+      "kind": "solo",
+      "name": "NeBITula Games",
+      "legal": "Luka Asatiani",
+      "regId": "",
+      "city": "თბილისი",
+      "founded": 2000,
+      "size": "",
+      "roles": [
+        "developer",
+        "art",
+        "audio",
+        "porting"
+      ],
+      "website": "",
+      "country": "",
+      "email": "nebitula@gmail.com",
+      "contact": "",
+      "about": "NeBITula Games - ერთკაციანი გეიმდეველოპერული „სტუდია“. ყოველი ახალი თამაში - ახალი არტსტილი, ახალი მექანიკა და უამრავი ექსპერიმენტი.",
+      "aboutEn": "NeBITula Games is an independent one-person game studio exploring ideas, mechanics, and worlds across different genres and art styles. From small experimental games to larger adventures, every project is an opportunity to build something distinctive.",
+      "logo": "",
+      "links": {
+        "itch": "https://nebitula.itch.io/"
+      },
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "გიორგი-ასლამაზიშვილი",
+      "kind": "solo",
+      "name": "mrfisherstudio",
+      "legal": "გიორგი ასლამაზიშვილი",
+      "regId": "",
+      "city": "თბილისი",
+      "founded": 1988,
+      "size": "",
+      "roles": [
+        "developer"
+      ],
+      "website": "https://mrfisherstudio.com",
+      "country": "",
+      "email": "info@spintegra.pro",
+      "contact": "",
+      "about": "უბრალოდ ვერთობი",
+      "aboutEn": "",
+      "logo": "",
+      "links": {
+        "itch": "https://mrfisherstudio.itch.io/where-embers-stay",
+        "appstore": "https://apps.apple.com/us/app/where-embers-stay/id6815169145"
+      },
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
     }
   ]
 }

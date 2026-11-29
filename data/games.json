@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
     {
       "id": "besos-shawarma",
@@ -4285,6 +4285,456 @@
       "validated": "2026-11-07",
       "created": "2026-11-07",
       "updated": "2026-11-07"
+    },
+    {
+      "id": "cineruption",
+      "name": "Cineruption",
+      "studioId": "luka-asatiani",
+      "publisherId": "",
+      "status": "upcoming",
+      "releaseDate": "2026-11-15",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "puzzle",
+        "platformer"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "უფასო",
+      "langs": "",
+      "about": "Cut the film you're standing in. Splice lost scenes back. Save the Director's cut before it burns.",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/cineruption"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMyMjc3MzI0LmpwZw==/original/5SMuOQ.jpg",
+        "hero": "https://img.itch.zone/aW1nLzMyMjc3MzI0LmpwZw==/original/5SMuOQ.jpg"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "2026-11-20T14:49:36.725Z",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "coalheart",
+      "name": "Coalheart",
+      "studioId": "luka-asatiani",
+      "publisherId": "",
+      "status": "released",
+      "releaseDate": "2026-10-23",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "puzzle"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "",
+      "langs": "",
+      "about": "A little coal creature carries fire through a torch-lit temple. Torches never refill, so every ember counts.",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/coalheart"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMxMjQyMzI4LnBuZw==/original/%2FPMoG%2F.png",
+        "hero": "https://img.itch.zone/aW1nLzMxMjQyMzI4LnBuZw==/original/%2FPMoG%2F.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "2026-11-20T14:49:36.725Z",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "cineruption-2",
+      "name": "Cineruption",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "upcoming",
+      "releaseDate": "2026-11-15",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "puzzle",
+        "platformer"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "უფასო",
+      "langs": "",
+      "about": "Cut the film you're standing in. Splice lost scenes back. Save the Director's cut before it burns.",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/cineruption"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMyMjc3MzI0LmpwZw==/original/5SMuOQ.jpg",
+        "hero": "https://img.itch.zone/aW1nLzMyMjc3MzI0LmpwZw==/original/5SMuOQ.jpg"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "2026-11-20T14:49:36.725Z",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "coalheart-2",
+      "name": "Coalheart",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "released",
+      "releaseDate": "2026-10-23",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "puzzle"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "",
+      "langs": "",
+      "about": "A little coal creature carries fire through a torch-lit temple. Torches never refill, so every ember counts.",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/coalheart"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMxMjQyMzI4LnBuZw==/original/%2FPMoG%2F.png",
+        "hero": "https://img.itch.zone/aW1nLzMxMjQyMzI4LnBuZw==/original/%2FPMoG%2F.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "2026-11-20T14:49:36.725Z",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "rem-rush",
+      "name": "REM Rush",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "upcoming",
+      "releaseDate": "2026-10-31",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "puzzle"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "",
+      "langs": "",
+      "about": "Guide a sleepwalker through the factory by changing the speed of everything",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/rem-rush"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMxNjI5MzA2LnBuZw==/original/bHni7c.png",
+        "hero": "https://img.itch.zone/aW1nLzMxNjI5MzA2LnBuZw==/original/bHni7c.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "inklination",
+      "name": "Inklination",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "upcoming",
+      "releaseDate": "2026-11-29",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "platformer"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "Rust",
+      "price": "",
+      "langs": "",
+      "about": "A one-button ink platformer: swing on chains and climb ten pages of ruins before the rising ink catches you.",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/inklination"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMyOTg2NTQ2LnBuZw==/original/ZUyh4q.png",
+        "hero": "https://img.itch.zone/aW1nLzMyOTg2NTQ2LnBuZw==/original/ZUyh4q.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "blotosis",
+      "name": "BloTosis",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "upcoming",
+      "releaseDate": "",
+      "year": 0,
+      "mobile": false,
+      "genres": [
+        "puzzle",
+        "action"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "Rust",
+      "price": "",
+      "langs": "",
+      "about": "A drop of ink cell divides into mirrored cells. Control them all at once, and fill every circle before the time runs out",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/blotosis"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMxMjk2Nzk2LnBuZw==/original/x1AZZx.png",
+        "hero": "https://img.itch.zone/aW1nLzMxMjk2Nzk2LnBuZw==/original/x1AZZx.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "heliophobe",
+      "name": "Heliophobe",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "upcoming",
+      "releaseDate": "2026-11-03",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "adventure"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "",
+      "langs": "",
+      "about": "A little puff creature on a journey through the shade. Whatever you do, avoid the light!",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/heliophobe"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMxNzg2ODMxLnBuZw==/original/Zl3yLq.png",
+        "hero": "https://img.itch.zone/aW1nLzMxNzg2ODMxLnBuZw==/original/Zl3yLq.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "hourglass-rush",
+      "name": "Hourglass Rush",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "upcoming",
+      "releaseDate": "2026-10-31",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "action"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "",
+      "langs": "",
+      "about": "A grain of sand, an endless fall, a clockwork world driven by speed",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/hourglass-rush"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMxNjI0NDIyLnBuZw==/original/CJCXjK.png",
+        "hero": "https://img.itch.zone/aW1nLzMxNjI0NDIyLnBuZw==/original/CJCXjK.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "bishop-takes-all",
+      "name": "Bishop Takes All",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "upcoming",
+      "releaseDate": "",
+      "year": 0,
+      "mobile": false,
+      "genres": [
+        "strategy",
+        "puzzle"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "",
+      "langs": "",
+      "about": "Slide diagonally, see every strike coming, weave to sidestep: a turn-based crypt crawl on chessboard floors.",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/bishop-takes-all"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMxMjI0NTQwLnBuZw==/original/fWacE%2F.png",
+        "hero": "https://img.itch.zone/aW1nLzMxMjI0NTQwLnBuZw==/original/fWacE%2F.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "zigzag-express",
+      "name": "ZigZag Express",
+      "studioId": "luka-asatiani-2",
+      "publisherId": "",
+      "status": "released",
+      "releaseDate": "",
+      "year": 0,
+      "mobile": false,
+      "genres": [
+        "action"
+      ],
+      "platforms": [
+        "itch.io"
+      ],
+      "engine": "",
+      "price": "",
+      "langs": "",
+      "about": "From autumn valleys to frozen peaks, one tap at a time!",
+      "aboutEn": "",
+      "stores": {
+        "itch": "https://nebitula.itch.io/zigzag-express"
+      },
+      "art": {
+        "capsule": "https://img.itch.zone/aW1nLzMwODkyOTE1LnBuZw==/original/HKUWJm.png",
+        "hero": "https://img.itch.zone/aW1nLzMwODkyOTE1LnBuZw==/original/HKUWJm.png"
+      },
+      "localArt": "",
+      "source": "itch",
+      "parsedAt": "",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "where-embers-stay",
+      "name": "Where-Embers-Stay",
+      "studioId": "გიორგი-ასლამაზიშვილი",
+      "publisherId": "",
+      "status": "released",
+      "releaseDate": "2026-11-04",
+      "year": 2026,
+      "mobile": false,
+      "genres": [
+        "simulation",
+        "adventure"
+      ],
+      "platforms": [
+        "App Store",
+        "itch.io",
+        "Web"
+      ],
+      "engine": "Godot",
+      "price": "Free",
+      "langs": "EN",
+      "about": "A fire to tend. A friend to find. A place to call home.\n\nStep into Where Embers Stay, a woodland survival adventure where every journey begins with a spark. Gather what you need, turn raw materials into useful tools, and build a camp that welcomes you back when the light fades.\n\nFollow Mira and Travis as they search for Lucky. Beyond the next trail lie new places to explore, supplies to discover, and small moments that make the wilderness feel like home.\n\nEXPLORE BEYOND THE FIRELIGHT\nTravel through connected landscapes, repair crossings, and find the resources that let you venture further. Prepare before you leave: the way out is only half the journey.\n\nBUILD A CAMP WORTH RETURNING TO\nCraft tools, upgrade equipment, and expand your camp with storage, cooking and workstations. Put each hard-earned resource to work and turn a simple clearing into your refuge.\n\nMAKE READY FOR THE NIGHT\nGather food, keep water close, and fuel the fire. Balance hunger, thirst and warmth as day turns to night. Out in the cold, a well-prepared camp makes all the difference.\n\nFIND YOUR WAY BACK TOGETHER\nFollow a story of companionship and perseverance with Mira, Travis and Lucky. Make room for more than survival: build a place to belong.\n\nNo account or sign-in is required. Progress is saved on your device. Optional rewarded ads offer gameplay benefits, including finishing crafting preparation; loading ads requires an internet connection.\n\nKeep the embers alive. Make this place your home.",
+      "aboutEn": "",
+      "stores": {
+        "appstore": "https://apps.apple.com/us/app/where-embers-stay/id6815169145",
+        "itch": "https://mrfisherstudio.itch.io/where-embers-stay",
+        "web": "https://mrfisherstudio.com"
+      },
+      "art": {
+        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/63/2d/eb632ddb-99f3-2e8d-1209-2a9491866518/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+        "hero": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/72/38/28723817-f14a-05e5-2a95-75a1a2eaad8c/01-fishing.png/320x480bb.jpg",
+        "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/63/2d/eb632ddb-99f3-2e8d-1209-2a9491866518/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+        "shots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/72/38/28723817-f14a-05e5-2a95-75a1a2eaad8c/01-fishing.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/7b/e7/cb7be7e2-0204-9dd6-5deb-05ec190ad2f8/02-camp.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/8d/16/5e8d1643-1f07-172c-6dad-d434d5d8e33b/03-crafting.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/30/3e/d5303e21-bad3-4a88-9f3f-3e7571e574c5/04-gathering.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/b5/04/28b50470-bf6c-d2ca-19c3-2da2e9e66920/05-companion.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/61/44/ba614484-56f8-947d-0a1e-9e5a77e4201a/06-exploration.png/320x480bb.jpg"
+        ]
+      },
+      "localArt": "",
+      "source": "appstore",
+      "parsedAt": "2026-11-12T18:22:15.569Z",
+      "verified": true,
+      "active": true,
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
     }
   ]
 }
