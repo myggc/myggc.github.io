@@ -420,30 +420,33 @@
     },
     {
       "id": "tensu-forge",
-      "kind": "team",
+      "kind": "company",
       "name": "Tensu Forge",
       "legal": "Tensu Forge",
-      "regId": "",
-      "city": "თბილისი",
-      "founded": 2025,
-      "size": "",
+      "regId": "32-0875289",
+      "city": "საზღვარგარეთ",
+      "founded": "2026-10-14",
+      "size": "3-5",
       "roles": [
         "developer"
       ],
-      "website": "https://tensuforge.com",
-      "email": "tornike.jortsoft@gmail.com",
-      "contact": "თორნიკე ჯორთმენაძე",
-      "about": "ვქმნით მაღალი ხარისხის მობილურ თამაშებს ჩამთრევი გეიმფლეით, დახვეწილი ვიზუალით და დასამახსოვრებელი გამოცდილებით.",
-      "aboutEn": "We create high-quality mobile games with a focus on engaging gameplay, polished visuals, and memorable player experiences.",
-      "logo": "images/logos/tensu-forge.jpg?v=1790937518061",
+      "website": "https://tensuforge.com/",
+      "country": "US",
+      "email": "hello@tensuforge.com",
+      "contact": "",
+      "about": "ვქმნით მაღალი ხარისხის მობილურ თამაშებს ჩამთრევი გეიმფლეით, დახვეწილი ვიზუალით და დასამახსოვრებელი გამოცდილებით. (ქართველებისგან შემდგარი გუნდი. რეგისტრირებულია ამერიკაში. )",
+      "aboutEn": "Georgian indie studio",
+      "logo": "https://play-lh.googleusercontent.com/_USX_5OWZb48JRA0KziwbD3M75OHBJCwacRRIDdMdduXFL_MgFfJeEIrcz1c4YDob1Gv",
       "links": {
-        "linkedin": "https://www.linkedin.com/company/tensu-forge/"
+        "linkedin": "https://www.linkedin.com/company/tensu-forge",
+        "youtube": "https://www.youtube.com/channel/UCznWXFsrBx8PjwzCrkNHwNg",
+        "googleplay": "https://play.google.com/store/apps/dev?id=7197800272138867882"
       },
       "verified": true,
       "active": true,
-      "validated": "2026-10-02",
-      "created": "2026-10-02",
-      "updated": "2026-10-02"
+      "validated": "2026-11-29",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
     },
     {
       "id": "xidepunk-studio",
