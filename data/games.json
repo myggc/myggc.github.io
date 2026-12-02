@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
     {
       "id": "besos-shawarma",
@@ -3939,23 +3939,23 @@
         "steam": "https://store.steampowered.com/app/678200/VR_Table_Sports/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678200/header.jpg?t=1524387514",
-        "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/678200?t=1524387514",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678200/header.jpg?t=1796204205",
+        "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/678200?t=1796204205",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678200/ss_6b18faa8a1d0fcea9020fbe8aacfaf28fa22aa8e.600x338.jpg?t=1524387514",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678200/ss_dce92f90ae39b9aed983590b9ffd594e0db67610.600x338.jpg?t=1524387514",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678200/ss_1197e8a2b0bf1f7ef171cd0d41005fca7a0f38a7.600x338.jpg?t=1524387514"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678200/ss_6b18faa8a1d0fcea9020fbe8aacfaf28fa22aa8e.600x338.jpg?t=1796204205",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678200/ss_dce92f90ae39b9aed983590b9ffd594e0db67610.600x338.jpg?t=1796204205",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678200/ss_1197e8a2b0bf1f7ef171cd0d41005fca7a0f38a7.600x338.jpg?t=1796204205"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-10-06T16:17:46.876Z",
+      "parsedAt": "2026-12-02T13:54:34.744Z",
       "verified": false,
       "active": true,
       "validated": "2026-10-06",
       "created": "2026-10-06",
-      "updated": "2026-10-06"
+      "updated": "2026-12-02"
     },
     {
       "id": "retro-coder-2000",
