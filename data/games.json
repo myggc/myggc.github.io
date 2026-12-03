@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "id": "besos-shawarma",
@@ -2283,29 +2283,29 @@
       "engine": "Unity",
       "price": "",
       "langs": "English, Georgian",
-      "about": "Somewhere in the snowy Caucasus, Babu needs rescuing and you're the rescue team and carry Babu home on your back. Gently.",
+      "about": "A co-op rescue game where you and your friends try to bring injured hikers down a dangerous mountain.",
       "aboutEn": "",
       "stores": {
         "steam": "https://store.steampowered.com/app/5219000/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/f9d1eef224875e464851759d05a3bfb3e1cc053e/header.jpg?t=1793268655",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/4fa708e13e9dde01c2f4aae924c76db4e7e1e95a/page_bg_raw.jpg?t=1793268655",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/f9d1eef224875e464851759d05a3bfb3e1cc053e/header.jpg?t=1796230387",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/4fa708e13e9dde01c2f4aae924c76db4e7e1e95a/page_bg_raw.jpg?t=1796230387",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/35a73bb18d8a23371d49b6d19582318daa982080/ss_35a73bb18d8a23371d49b6d19582318daa982080.600x338.jpg?t=1793268655",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/546871da28efffae5ffb810f6bdf075a16ecea39/ss_546871da28efffae5ffb810f6bdf075a16ecea39.600x338.jpg?t=1793268655",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/40f04e79f2b5f926364f52e7b7e66b178fce344c/ss_40f04e79f2b5f926364f52e7b7e66b178fce344c.600x338.jpg?t=1793268655"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/35a73bb18d8a23371d49b6d19582318daa982080/ss_35a73bb18d8a23371d49b6d19582318daa982080.600x338.jpg?t=1796230387",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/546871da28efffae5ffb810f6bdf075a16ecea39/ss_546871da28efffae5ffb810f6bdf075a16ecea39.600x338.jpg?t=1796230387",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/40f04e79f2b5f926364f52e7b7e66b178fce344c/ss_40f04e79f2b5f926364f52e7b7e66b178fce344c.600x338.jpg?t=1796230387"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-10-29T10:54:54.196Z",
+      "parsedAt": "2026-12-03T18:10:19.719Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-20",
       "created": "2026-09-20",
-      "updated": "2026-10-29"
+      "updated": "2026-12-03"
     },
     {
       "id": "the-liftman",
@@ -3931,7 +3931,7 @@
         "Steam"
       ],
       "engine": "",
-      "price": "$7.99",
+      "price": "$1.19",
       "langs": "English",
       "about": "Three table sports simulator in one game! Play Foosball, Ping pong and Air hockey with your friends and other people from around the world. Meet them in different places with various avatars and have fun together :)",
       "aboutEn": "",
@@ -3950,12 +3950,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-02T13:54:34.744Z",
+      "parsedAt": "2026-12-03T18:11:11.807Z",
       "verified": false,
       "active": true,
       "validated": "2026-10-06",
       "created": "2026-10-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "id": "retro-coder-2000",
@@ -4170,7 +4170,7 @@
         "Web"
       ],
       "engine": "",
-      "price": "$1.79",
+      "price": "$0.87",
       "langs": "English, Simplified Chinese, Russian",
       "about": "\"The Bunker Notes\" is a visual novel about a concrete trap where the past whispers through the cracks of rusted doors. In this world, survival is everything; meeting another person might be your last mistake.",
       "aboutEn": "",
@@ -4179,22 +4179,22 @@
         "web": "https://www.syntheticdomain.com/portfolio/thebunkernotes"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1793736960",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1793736960",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1796319206",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1796319206",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1793736960",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1793736960",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1793736960"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1796319206",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1796319206",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1796319206"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-11-03T21:49:17.870Z",
+      "parsedAt": "2026-12-03T18:11:18.261Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-11-03"
+      "updated": "2026-12-03"
     },
     {
       "id": "aim-war-protocol",
