@@ -45,7 +45,7 @@
       "id": "mtatsminda-studio",
       "kind": "solo",
       "name": "Mtatsminda Studio",
-      "legal": "Iakob Janiashvili",
+      "legal": "იაკობ ჯანიაშვილი",
       "regId": "5764",
       "city": "თბილისი",
       "founded": 0,
@@ -54,6 +54,7 @@
         "developer"
       ],
       "website": "",
+      "country": "",
       "email": "mtatsmindastudio@gmail.com",
       "contact": "",
       "about": "მე ვარ სოლო დეველოპერი (Mtatsminda Studio). უმეტესწილად ვქმნი ატმოსფერულ, ნარატივზე დაფუძნებულ ინდი თამაშებს. ჩემი პირველი კომერციული პროექტია Steam-ზე გამოშვებული ჰორორ PSX თამაში „Beso's Shawarma“.",
@@ -69,7 +70,7 @@
       "active": true,
       "validated": "2026-10-02",
       "created": "2026-09-06",
-      "updated": "2026-10-02"
+      "updated": "2026-12-04"
     },
     {
       "id": "შპს-რევოლტ-ენთერთეინმენთი",
@@ -506,7 +507,7 @@
       "id": "zurab-barisashvili",
       "kind": "solo",
       "name": "Zurab Barisashvili",
-      "legal": "Zurab Barisashvili",
+      "legal": "ზურაბ ბერისაშვილი",
       "regId": "",
       "city": "",
       "founded": 0,
@@ -515,6 +516,7 @@
         "art"
       ],
       "website": "https://www.artstation.com/devil13fhd",
+      "country": "",
       "email": "rock.zuka@gmail.com",
       "contact": "",
       "about": "არტ დირექტორი 13 წელზე მეტი გამოცდილებით AAA, AA, რეალისტურ, სტილიზებულ და live-service პროექტებში. სპეციალიზაცია: ვიზუალური მიმართულება, არტ დირექშენი, გარემოს არტი, წარმოების პაიპლაინები, გუნდის ხელმძღვანელობა და სხვადასხვა მიმართულების გუნდებთან თანამშრომლობა.",
@@ -527,7 +529,7 @@
       "active": true,
       "validated": "2026-10-02",
       "created": "2026-10-02",
-      "updated": "2026-10-02"
+      "updated": "2026-12-04"
     },
     {
       "id": "ავთანდილ-ღვინიაშვილი",
@@ -665,7 +667,7 @@
       "id": "shako-pkhaladze",
       "kind": "solo",
       "name": "(OGD) one guy development",
-      "legal": "Shako Pkhaladze",
+      "legal": "შაკო ფხალაძე",
       "regId": "",
       "city": "",
       "founded": 0,
@@ -674,6 +676,7 @@
         "developer"
       ],
       "website": "",
+      "country": "",
       "email": "pxaladze415@gmail.com",
       "contact": "",
       "about": "ვარ დამოუკიდებელი სოლო დეველოპერი. ჯერ არ მაქვს დაფაბლიშებული თამაში, მაგრამ მალე გამოვა ჩემი story-driven ჰორორი. ყველაფერს ვაკეთებ მარტო, ვმუშაობ Unreal Engine-ზე: სთორი, მექანიკები, სინემატიკები, ლეველ დიზაინი, მოდელები, ხმები და არტი.",
@@ -686,13 +689,13 @@
       "active": true,
       "validated": "2026-10-02",
       "created": "2026-10-02",
-      "updated": "2026-10-02"
+      "updated": "2026-12-04"
     },
     {
       "id": "beka-bitarashvili",
       "kind": "solo",
       "name": "CODEMAMA",
-      "legal": "Beka Bitarashvili",
+      "legal": "ბექა ბიტარაშვილი",
       "regId": "",
       "city": "თბილისი",
       "founded": 1994,
@@ -701,6 +704,7 @@
         "developer"
       ],
       "website": "",
+      "country": "",
       "email": "bekabitarashvili@gmail.com",
       "contact": "",
       "about": "მე ვარ ბექა ბიტარაშვილი, სოლო დეველოპერი. თამაშების კეთება დავიწყე Python-ის ნეითივზე და შემდეგ გადავედი Godot-ის ძრავზე, დღეს ამ ძრავზე ვმუშაობ.",
@@ -713,7 +717,7 @@
       "active": true,
       "validated": "2026-10-10",
       "created": "2026-10-02",
-      "updated": "2026-10-10"
+      "updated": "2026-12-04"
     },
     {
       "id": "გიორგი-დვალიშვილი",
@@ -1002,8 +1006,8 @@
     {
       "id": "santawar-studio",
       "kind": "solo",
-      "name": "Beka",
-      "legal": "Santawar Studio",
+      "name": "Santawar Studio",
+      "legal": "ბექა გოგინოვი",
       "regId": "",
       "city": "ქუთაისი",
       "founded": 1999,
@@ -1012,6 +1016,7 @@
         "developer"
       ],
       "website": "https://santawarstudio.netlify.app/",
+      "country": "",
       "email": "bgoginovi@gmail.com",
       "contact": "",
       "about": "ვაკეთებ ინდი თამაშებს და ვუზიარებ ხალხს",
@@ -1027,13 +1032,13 @@
       "active": true,
       "validated": "2026-10-14",
       "created": "2026-10-14",
-      "updated": "2026-10-14"
+      "updated": "2026-12-04"
     },
     {
       "id": "i-e-aleksei-beliakov",
       "kind": "solo",
       "name": "Synthetic Domain",
-      "legal": "Aleksei Beliakov",
+      "legal": "ალექსეი ბელიაკოვი",
       "regId": "",
       "city": "ბათუმი",
       "founded": 0,
@@ -1045,6 +1050,7 @@
         "outsourcing"
       ],
       "website": "https://linktr.ee/syntheticdomain",
+      "country": "",
       "email": "pr@syntheticdomain.com",
       "contact": "",
       "about": "Synthetic Domain არის სრულად დისტანციური შემოქმედებითი სტუდია, რომელსაც უყვარს PC-ებისა და კონსოლებისთვის ინდი თამაშების შექმნა. ჩვენ 2017 წელს დავიწყეთ, როგორც მცირე გუნდმა, რომელიც პირად პროექტზე მუშაობდა, მაგრამ დროთა განმავლობაში ვიქეცით სტუდიად, რომელმაც რამდენიმე თამაში და პროგრამული პროექტი გამოუშვა. ამჟამად ჩვენ ახალ პროდუქტებს ვუშვებთ და ფოკუსირებული ვართ ჩვენი სათამაშო ფრენჩაიზებისა და არსებული პროექტების პოპულარიზაციასა და განვითარებაზე.  ჩვენი მიზანი მარტივია: შევქმნათ თამაშები, რომლებიც თქვენთან დარჩება, ემოციურად, ვიზუალურად და მექანიკურად.",
@@ -1067,13 +1073,13 @@
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-10-31"
+      "updated": "2026-12-04"
     },
     {
       "id": "luka-asatiani",
       "kind": "solo",
       "name": "NeBITula Games",
-      "legal": "Luka Asatiani",
+      "legal": "ლუკა ასათიანი",
       "regId": "",
       "city": "თბილისი",
       "founded": 2000,
@@ -1133,7 +1139,7 @@
       "id": "mykola-akimov",
       "kind": "solo",
       "name": "AKV Studio",
-      "legal": "Mykola Akimov",
+      "legal": "მიკოლა აკიმოვი",
       "regId": "",
       "city": "თბილისი",
       "founded": 1989,
