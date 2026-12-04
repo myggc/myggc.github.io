@@ -884,17 +884,18 @@
     },
     {
       "id": "happy-bat-games",
-      "kind": "team",
+      "kind": "company",
       "name": "Happy Bat Games",
-      "legal": "Happy Bat Games",
-      "regId": "",
+      "legal": "შპს ჰეფი ბეთ",
+      "regId": "405188470",
       "city": "თბილისი",
-      "founded": 2017,
-      "size": "",
+      "founded": "2017-02-03",
+      "size": "6-10",
       "roles": [
         "developer"
       ],
-      "website": "https://www.happybat.com/",
+      "website": "",
+      "country": "",
       "email": " ",
       "contact": "",
       "about": "თბილისური სტუდია, დაარსებული 2017 წელს. ქმნის ჰიბრიდულ და ჰიპერ-კაჟუალ მობილურ თამაშებს; ადრე VR თამაშებიც (VR Table Sports, Mad Farm).",
@@ -910,7 +911,7 @@
       "active": true,
       "validated": "",
       "created": "2026-10-02",
-      "updated": "2026-10-06"
+      "updated": "2026-12-04"
     },
     {
       "id": "maxhp-studio",
