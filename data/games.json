@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "id": "besos-shawarma",
@@ -1865,23 +1865,23 @@
         "steam": "https://store.steampowered.com/app/969330/The_Way_of_Wrath/?curator_clanid=34849725"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/header.jpg?t=1795529137",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/page_bg_raw.jpg?t=1795529137",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/header.jpg?t=1796333801",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/page_bg_raw.jpg?t=1796333801",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_b135bf0d12ff41c9f25c48d7130f70230e2b6a35.600x338.jpg?t=1795529137",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_abd3655457363e5ec4e72d7be91e2385053151af.600x338.jpg?t=1795529137",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_dda2eee5c0a25a36989f21bf0120abe0fd225e85.600x338.jpg?t=1795529137"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_b135bf0d12ff41c9f25c48d7130f70230e2b6a35.600x338.jpg?t=1796333801",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_abd3655457363e5ec4e72d7be91e2385053151af.600x338.jpg?t=1796333801",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_dda2eee5c0a25a36989f21bf0120abe0fd225e85.600x338.jpg?t=1796333801"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-11-24T14:52:54.127Z",
+      "parsedAt": "2026-12-04T13:53:39.902Z",
       "verified": false,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-11-24"
+      "updated": "2026-12-04"
     },
     {
       "id": "back-to-the-collis",
@@ -1902,30 +1902,30 @@
       ],
       "engine": "",
       "price": "",
-      "langs": "English",
+      "langs": "English, French, Spanish - Spain, Russian, Simplified Chinese",
       "about": "Back To The Collis is a story-rich, fully hand-drawn 2D Point & Click adventure puzzle. Embark on a journey alongside the main character, Benjamin, to solve lots of engaging puzzles and explore the town of Collis, outstanding by its memorable populace.",
       "aboutEn": "",
       "stores": {
         "steam": "https://store.steampowered.com/app/2333220/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333220/a83c58c8d89c3e10a85e1c92d1656794f2460b0c/header.jpg?t=1794310395",
-        "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2333220?t=1794310395",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333220/a83c58c8d89c3e10a85e1c92d1656794f2460b0c/header.jpg?t=1796374459",
+        "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2333220?t=1796374459",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333220/1498952dcb29ef6e891611518b075481e9e0295e/ss_1498952dcb29ef6e891611518b075481e9e0295e.600x338.jpg?t=1794310395",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333220/808df67cecc7cdba5f20b03feb817cf588f0427b/ss_808df67cecc7cdba5f20b03feb817cf588f0427b.600x338.jpg?t=1794310395",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333220/1e0ac632fe33839297c3da4eb6ce979fe762fbb9/ss_1e0ac632fe33839297c3da4eb6ce979fe762fbb9.600x338.jpg?t=1794310395"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333220/1498952dcb29ef6e891611518b075481e9e0295e/ss_1498952dcb29ef6e891611518b075481e9e0295e.600x338.jpg?t=1796374459",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333220/808df67cecc7cdba5f20b03feb817cf588f0427b/ss_808df67cecc7cdba5f20b03feb817cf588f0427b.600x338.jpg?t=1796374459",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333220/1e0ac632fe33839297c3da4eb6ce979fe762fbb9/ss_1e0ac632fe33839297c3da4eb6ce979fe762fbb9.600x338.jpg?t=1796374459"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-11-10T12:39:32.037Z",
+      "parsedAt": "2026-12-04T13:53:41.234Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-11-10"
+      "updated": "2026-12-04"
     },
     {
       "id": "slapper-battle-cheek-slap",
@@ -4179,22 +4179,22 @@
         "web": "https://www.syntheticdomain.com/portfolio/thebunkernotes"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1796319206",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1796319206",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1796334318",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1796334318",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1796319206",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1796319206",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1796319206"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1796334318",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1796334318",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1796334318"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-03T18:11:18.261Z",
+      "parsedAt": "2026-12-04T13:54:53.182Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "id": "aim-war-protocol",
