@@ -4324,78 +4324,6 @@
       "updated": "2026-11-29"
     },
     {
-      "id": "coalheart",
-      "name": "Coalheart",
-      "studioId": "luka-asatiani",
-      "publisherId": "",
-      "status": "released",
-      "releaseDate": "2026-10-23",
-      "year": 2026,
-      "mobile": false,
-      "genres": [
-        "puzzle"
-      ],
-      "platforms": [
-        "itch.io"
-      ],
-      "engine": "",
-      "price": "",
-      "langs": "",
-      "about": "A little coal creature carries fire through a torch-lit temple. Torches never refill, so every ember counts.",
-      "aboutEn": "",
-      "stores": {
-        "itch": "https://nebitula.itch.io/coalheart"
-      },
-      "art": {
-        "capsule": "https://img.itch.zone/aW1nLzMxMjQyMzI4LnBuZw==/original/%2FPMoG%2F.png",
-        "hero": "https://img.itch.zone/aW1nLzMxMjQyMzI4LnBuZw==/original/%2FPMoG%2F.png"
-      },
-      "localArt": "",
-      "source": "itch",
-      "parsedAt": "2026-11-20T14:49:36.725Z",
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
-      "id": "rem-rush",
-      "name": "REM Rush",
-      "studioId": "luka-asatiani",
-      "publisherId": "",
-      "status": "upcoming",
-      "releaseDate": "2026-10-31",
-      "year": 2026,
-      "mobile": false,
-      "genres": [
-        "puzzle"
-      ],
-      "platforms": [
-        "itch.io"
-      ],
-      "engine": "",
-      "price": "",
-      "langs": "",
-      "about": "Guide a sleepwalker through the factory by changing the speed of everything",
-      "aboutEn": "",
-      "stores": {
-        "itch": "https://nebitula.itch.io/rem-rush"
-      },
-      "art": {
-        "capsule": "https://img.itch.zone/aW1nLzMxNjI5MzA2LnBuZw==/original/bHni7c.png",
-        "hero": "https://img.itch.zone/aW1nLzMxNjI5MzA2LnBuZw==/original/bHni7c.png"
-      },
-      "localArt": "",
-      "source": "itch",
-      "parsedAt": "",
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
       "id": "inklination",
       "name": "Inklination",
       "studioId": "luka-asatiani",
@@ -4458,151 +4386,6 @@
       "art": {
         "capsule": "https://img.itch.zone/aW1nLzMxMjk2Nzk2LnBuZw==/original/x1AZZx.png",
         "hero": "https://img.itch.zone/aW1nLzMxMjk2Nzk2LnBuZw==/original/x1AZZx.png"
-      },
-      "localArt": "",
-      "source": "itch",
-      "parsedAt": "",
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
-      "id": "heliophobe",
-      "name": "Heliophobe",
-      "studioId": "luka-asatiani",
-      "publisherId": "",
-      "status": "upcoming",
-      "releaseDate": "2026-11-03",
-      "year": 2026,
-      "mobile": false,
-      "genres": [
-        "adventure"
-      ],
-      "platforms": [
-        "itch.io"
-      ],
-      "engine": "",
-      "price": "",
-      "langs": "",
-      "about": "A little puff creature on a journey through the shade. Whatever you do, avoid the light!",
-      "aboutEn": "",
-      "stores": {
-        "itch": "https://nebitula.itch.io/heliophobe"
-      },
-      "art": {
-        "capsule": "https://img.itch.zone/aW1nLzMxNzg2ODMxLnBuZw==/original/Zl3yLq.png",
-        "hero": "https://img.itch.zone/aW1nLzMxNzg2ODMxLnBuZw==/original/Zl3yLq.png"
-      },
-      "localArt": "",
-      "source": "itch",
-      "parsedAt": "",
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
-      "id": "hourglass-rush",
-      "name": "Hourglass Rush",
-      "studioId": "luka-asatiani",
-      "publisherId": "",
-      "status": "upcoming",
-      "releaseDate": "2026-10-31",
-      "year": 2026,
-      "mobile": false,
-      "genres": [
-        "action"
-      ],
-      "platforms": [
-        "itch.io"
-      ],
-      "engine": "",
-      "price": "",
-      "langs": "",
-      "about": "A grain of sand, an endless fall, a clockwork world driven by speed",
-      "aboutEn": "",
-      "stores": {
-        "itch": "https://nebitula.itch.io/hourglass-rush"
-      },
-      "art": {
-        "capsule": "https://img.itch.zone/aW1nLzMxNjI0NDIyLnBuZw==/original/CJCXjK.png",
-        "hero": "https://img.itch.zone/aW1nLzMxNjI0NDIyLnBuZw==/original/CJCXjK.png"
-      },
-      "localArt": "",
-      "source": "itch",
-      "parsedAt": "",
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
-      "id": "bishop-takes-all",
-      "name": "Bishop Takes All",
-      "studioId": "luka-asatiani",
-      "publisherId": "",
-      "status": "upcoming",
-      "releaseDate": "",
-      "year": 0,
-      "mobile": false,
-      "genres": [
-        "strategy",
-        "puzzle"
-      ],
-      "platforms": [
-        "itch.io"
-      ],
-      "engine": "",
-      "price": "",
-      "langs": "",
-      "about": "Slide diagonally, see every strike coming, weave to sidestep: a turn-based crypt crawl on chessboard floors.",
-      "aboutEn": "",
-      "stores": {
-        "itch": "https://nebitula.itch.io/bishop-takes-all"
-      },
-      "art": {
-        "capsule": "https://img.itch.zone/aW1nLzMxMjI0NTQwLnBuZw==/original/fWacE%2F.png",
-        "hero": "https://img.itch.zone/aW1nLzMxMjI0NTQwLnBuZw==/original/fWacE%2F.png"
-      },
-      "localArt": "",
-      "source": "itch",
-      "parsedAt": "",
-      "verified": true,
-      "active": true,
-      "validated": "2026-11-29",
-      "created": "2026-11-29",
-      "updated": "2026-11-29"
-    },
-    {
-      "id": "zigzag-express",
-      "name": "ZigZag Express",
-      "studioId": "luka-asatiani",
-      "publisherId": "",
-      "status": "released",
-      "releaseDate": "",
-      "year": 0,
-      "mobile": false,
-      "genres": [
-        "action"
-      ],
-      "platforms": [
-        "itch.io"
-      ],
-      "engine": "",
-      "price": "",
-      "langs": "",
-      "about": "From autumn valleys to frozen peaks, one tap at a time!",
-      "aboutEn": "",
-      "stores": {
-        "itch": "https://nebitula.itch.io/zigzag-express"
-      },
-      "art": {
-        "capsule": "https://img.itch.zone/aW1nLzMwODkyOTE1LnBuZw==/original/HKUWJm.png",
-        "hero": "https://img.itch.zone/aW1nLzMwODkyOTE1LnBuZw==/original/HKUWJm.png"
       },
       "localArt": "",
       "source": "itch",
@@ -4698,6 +4481,45 @@
       "validated": "2026-11-29",
       "created": "2026-11-29",
       "updated": "2026-11-29"
+    },
+    {
+      "id": "rally-flow",
+      "name": "Rally Flow",
+      "studioId": "mykola-akimov",
+      "publisherId": "",
+      "status": "released",
+      "releaseDate": "2026-11-24",
+      "year": 2026,
+      "mobile": true,
+      "genres": [
+        "racing"
+      ],
+      "platforms": [
+        "Google Play",
+        "App Store"
+      ],
+      "engine": "Godot",
+      "price": "უფასო",
+      "langs": "",
+      "about": "Read the hills, hold the throttle. Side-view rally with honest physics.",
+      "aboutEn": "",
+      "stores": {
+        "googleplay": "https://play.google.com/store/apps/details?id=com.akvdev.rallyflow",
+        "appstore": "https://apps.apple.com/us/app/rally-flow/id6838749412"
+      },
+      "art": {
+        "capsule": "https://play-lh.googleusercontent.com/wdIaK80purlb1zhtrlWIhkxn-LYdV5VTchTnoT9UNvEPgm7bD_U69Eus9uINcfqY_jVWAaFXILlsGV6QMyuA",
+        "hero": "https://play-lh.googleusercontent.com/wdIaK80purlb1zhtrlWIhkxn-LYdV5VTchTnoT9UNvEPgm7bD_U69Eus9uINcfqY_jVWAaFXILlsGV6QMyuA",
+        "portrait": "https://play-lh.googleusercontent.com/wdIaK80purlb1zhtrlWIhkxn-LYdV5VTchTnoT9UNvEPgm7bD_U69Eus9uINcfqY_jVWAaFXILlsGV6QMyuA"
+      },
+      "localArt": "",
+      "source": "googleplay",
+      "parsedAt": "2026-12-03T11:36:54.627Z",
+      "verified": true,
+      "active": true,
+      "validated": "2026-12-04",
+      "created": "2026-12-04",
+      "updated": "2026-12-04"
     }
   ]
 }

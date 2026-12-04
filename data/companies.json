@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "items": [
     {
       "id": "madmoa",
@@ -1096,9 +1096,9 @@
       },
       "verified": true,
       "active": true,
-      "validated": "2026-11-29",
+      "validated": "2026-12-04",
       "created": "2026-11-29",
-      "updated": "2026-11-29"
+      "updated": "2026-12-04"
     },
     {
       "id": "გიორგი-ასლამაზიშვილი",
@@ -1128,6 +1128,40 @@
       "validated": "2026-11-29",
       "created": "2026-11-29",
       "updated": "2026-11-29"
+    },
+    {
+      "id": "mykola-akimov",
+      "kind": "solo",
+      "name": "AKV Studio",
+      "legal": "Mykola Akimov",
+      "regId": "",
+      "city": "თბილისი",
+      "founded": 1989,
+      "size": "",
+      "roles": [
+        "developer"
+      ],
+      "website": "https://rallyflow.akv-dev.com/",
+      "country": "",
+      "email": "akimov.studio@gmail.com",
+      "contact": "",
+      "about": "Solo indie developer. Rally Flow, a side-view rally with honest physics, is out on Google Play and App Store.",
+      "aboutEn": "Solo indie developer. Rally Flow, a side-view rally with honest physics, is out on Google Play and App Store.",
+      "logo": "",
+      "links": {
+        "telegram": "@akvdev",
+        "facebook": "https://www.facebook.com/akvgamedev",
+        "instagram": "https://www.instagram.com/akvgamedev/",
+        "youtube": "https://www.youtube.com/@akvgamedev",
+        "tiktok": "https://www.tiktok.com/@akvgamedev",
+        "appstore": "https://apps.apple.com/us/developer/mykola-akimov/id6838749414",
+        "googleplay": "https://play.google.com/store/apps/developer?id=AKV+Studio"
+      },
+      "verified": true,
+      "active": true,
+      "validated": "2026-12-04",
+      "created": "2026-12-04",
+      "updated": "2026-12-04"
     }
   ]
 }
