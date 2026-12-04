@@ -3357,16 +3357,16 @@
       "engine": "",
       "price": "Free",
       "langs": "EN, FR, DE, JA, PT, RU, ES, UK",
-      "about": "Are you ready for a fast-paced Warplane battles?\n\nHero Wings - delivers the most intense free to play action game. Build, upgrade, team up and compete. Survive epic fast-paced 3v3 multiplayer battles. Become the strongest and fastest pilot and destroy the enemy team! Select your fighter from different designs and powers. Choose your primary and special weapons from the great selection including: machineguns, missiles, cannons, shotguns, laser, frost and quantum weapons.\n\nFEATURES\n\nCOSTOMIZE THE STRONGEST WARPLANE - Outsmart your enemies by picking the right combination of aircrafts, weapons and characters. You can create your own warplane with unique skins to stand out and show off on the battlefield!\n\nDIFFERENT 3V3 GAME MODES - Snatch: squad up against the opposing team. Grab and hold gems to win.\nBounty: in under three minutes destroy enemies to earn points, the team with the most points is the winner!\n\nCHESTS - With every victory earn chests to unlock rewards, discover powerful new cards and upgrade existing ones. Build your card collection. This is your chance to be one step ahead of your enemies.\n\nMASTER YOUR ABILITIES - The game is easy to learn, but hard to master! Fighters with different speed, armor and weapons. Practice to control them like a pro to decide the course of the battle.\n\nProgress through numerous arenas. Level up your ranks to earn different prizes.\n\nPlay free anytime and anywhere!\n\nA steady internet connection required.",
+      "about": "Are you ready for a fast-paced Warplane battles?\n\nHero Wings - delivers the most intense free to play action game. Build, upgrade, team up and compete. Survive epic fast-paced 3v3 multiplayer battles. Become the strongest and fastest pilot and destroy the enemy team! Select your fighter from different designs and powers. Choose your primary and special weapons from the great selection including: machineguns, missiles, cannons, shotguns, laser, frost and quantum weapons.\n\nFEATURES\n\nCOSTOMIZE THE STRONGEST WARPLANE - Outsmart your enemies by picking the right combination of aircrafts, weapons and characters. You can create your own warplane with unique skins to stand out and show off on the battlefield!\n\nDIFFERENT 3V3 GAME MODES - Snatch: squad up against the opposing team. Grab and hold gems to win.\nBounty: in under three minutes destroy enemies to earn points, the team with the most points is the winner!\n\nCHESTS - With every victory earn chests to unlock rewards, discover powerful new cards and upgrade existing ones. Build your card collection. This is your chance to be one step ahead of your enemies.\n\nMASTER YOUR ABILITIES - The game is easy to learn, but hard to master! Fighters with different speed, armor and weapons. Practice to control them like a pro to decide the course of the battle.\n\nProgress through numerous arenas. Level up your ranks to earn different prizes.\n\nPlay free anytime and anywhere!\n\nA steady internet connection required.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://www.appidea.com/privacypolicy/HeroWings.html",
       "aboutEn": "",
       "stores": {
         "googleplay": "https://play.google.com/store/apps/details?id=com.appidea.herowings",
         "appstore": "https://apps.apple.com/us/app/hero-wings/id1506183208"
       },
       "art": {
-        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/df/e7/7cdfe7b7-2824-e803-ba10-5bee0db85716/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/6f/58/046f5823-399c-6475-c288-963d2df23a7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
         "hero": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/60/90/87/6090879e-4285-da99-7ffb-b105894da6fe/pr_source.png/406x228bb.png",
-        "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/df/e7/7cdfe7b7-2824-e803-ba10-5bee0db85716/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/6f/58/046f5823-399c-6475-c288-963d2df23a7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
         "shots": [
           "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/60/90/87/6090879e-4285-da99-7ffb-b105894da6fe/pr_source.png/406x228bb.png",
           "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/67/af/c1/67afc189-02f6-3ab5-a939-f4ddbdd64d78/pr_source.png/406x228bb.png",
@@ -3378,12 +3378,12 @@
       },
       "localArt": "",
       "source": "appstore",
-      "parsedAt": "2026-10-02T10:38:38.061Z",
+      "parsedAt": "2026-12-04T23:16:26.879Z",
       "verified": false,
       "active": true,
       "validated": "",
       "created": "2026-10-02",
-      "updated": "2026-10-02"
+      "updated": "2026-12-04"
     },
     {
       "id": "sword-fish-3d",
@@ -4123,7 +4123,7 @@
         "Epic Games"
       ],
       "engine": "Unity",
-      "price": "$9.99",
+      "price": "$4.99",
       "langs": "English, French, German, Spanish - Spain, Portuguese - Brazil, Simplified Chinese, Korean, Polish, Russian, Turkish, Japanese, Traditional Chinese",
       "about": "Become the Final Boss! Play any way you want, combine followers from different factions, and win spectacular turn-based battles. Expand your Empire of Darkness and seek a powerful artifact that can change the fate of the world.",
       "aboutEn": "",
@@ -4145,12 +4145,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-11-01T20:32:19.361Z",
+      "parsedAt": "2026-12-04T23:16:49.317Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-11-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "the-bunker-notes-horror-drama-visual-novel",
@@ -4179,17 +4179,17 @@
         "web": "https://www.syntheticdomain.com/portfolio/thebunkernotes"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1796334318",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1796334318",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1796408036",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1796408036",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1796334318",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1796334318",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1796334318"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1796408036",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1796408036",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1796408036"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-04T13:54:53.182Z",
+      "parsedAt": "2026-12-04T23:16:50.750Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
@@ -4488,10 +4488,11 @@
       "studioId": "mykola-akimov",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "2026-11-24",
+      "releaseDate": "2026-11-28",
       "year": 2026,
       "mobile": true,
       "genres": [
+        "simulation",
         "racing"
       ],
       "platforms": [
@@ -4499,22 +4500,30 @@
         "App Store"
       ],
       "engine": "Godot",
-      "price": "უფასო",
-      "langs": "",
-      "about": "Read the hills, hold the throttle. Side-view rally with honest physics.",
+      "price": "Free",
+      "langs": "EN, UK",
+      "about": "Rally Flow is a side-view rally game where the corners are replaced by crests. Your co-driver does not call \"left 3\", the pacenote cards show the shape and the height of the hill ahead, and the co-driver's voice warns you before the big ones. One control: the throttle. Release it and the car brakes. There is no air control, so everything is decided before you take off.\n\nREAD THE ROAD\nTwo cards in the corner of the screen say what is coming: how high the next crest is and how far away it sits. Get the speed right and the car flows over the terrain. Get it wrong and you land on the nose.\n\nHONEST PHYSICS\nWeight, suspension travel, grip on loose gravel, the car is a physics body, not an animation. Damage is tracked separately for the engine, the front end, the wheels, the suspension and the drivetrain; hit hard enough and the stage is over.\n\nCHAMPIONSHIP\nSeven special stages across Ukraine: sunflower fields, pine cuttings, an industrial valley and a field road in a thunderstorm. From SS1 \"Sonyashnyk\" to the Power Stage \"Verkhovyna\", and then the finale \"Chornozem\": heavy rain, deep mud and tires level 2 required. Every stage has bronze, silver and gold target times, and a silver opens the next one.\n\nDUEL\nOne of the stages is a duel: a rival runs a parallel lane beside you, and the HUD shows the gap in real time, section by section. The second leg swaps the tracks, you drive the rival's road, the rival drives yours.\n\nFREE RIDE\nAn endless procedurally generated track with no timer. Same physics, same scoring, no pressure. Pick rain if you like: a wet road and longer braking.\n\nTRICKS AND SCORE\nAir, hill to hill, on the edge, clean risk builds a multiplier. Damage resets it.\n\nGARAGE\nFour rally cars and four upgrade lines: engine, suspension, tires and durability. Coins come from racing, there are no purchases of any kind.\n\nDAY AND NIGHT\nDawn, day, dusk and night. At night the world is only what your headlights reach.\n\nPLAYS FULLY OFFLINE\nNo ads. No in-app purchases. No account. No connection needed to play. Optional gameplay analytics are sent only if you turn them on, and you can turn them off at any time in Settings.\n\nLanguages: English, Ukrainian, German, French, Spanish, Italian, Portuguese (Brazil), Polish, Turkish, Japanese, Korean, Chinese (Simplified).",
       "aboutEn": "",
       "stores": {
         "googleplay": "https://play.google.com/store/apps/details?id=com.akvdev.rallyflow",
         "appstore": "https://apps.apple.com/us/app/rally-flow/id6838749412"
       },
       "art": {
-        "capsule": "https://play-lh.googleusercontent.com/wdIaK80purlb1zhtrlWIhkxn-LYdV5VTchTnoT9UNvEPgm7bD_U69Eus9uINcfqY_jVWAaFXILlsGV6QMyuA",
-        "hero": "https://play-lh.googleusercontent.com/wdIaK80purlb1zhtrlWIhkxn-LYdV5VTchTnoT9UNvEPgm7bD_U69Eus9uINcfqY_jVWAaFXILlsGV6QMyuA",
-        "portrait": "https://play-lh.googleusercontent.com/wdIaK80purlb1zhtrlWIhkxn-LYdV5VTchTnoT9UNvEPgm7bD_U69Eus9uINcfqY_jVWAaFXILlsGV6QMyuA"
+        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/31/91/6431912a-a52e-73aa-948c-d8603090cf54/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+        "hero": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/cc/e0/5bcce0bb-4b20-d73c-10f6-14318f20e857/01_crest.png/320x480bb.jpg",
+        "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/31/91/6431912a-a52e-73aa-948c-d8603090cf54/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+        "shots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/cc/e0/5bcce0bb-4b20-d73c-10f6-14318f20e857/01_crest.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/06/7a/30067a74-c678-4094-1645-a044301f1df6/02_chornozem_rain.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/be/2a/81be2a8b-90fd-9f67-e9d1-5153afac1131/03_duel.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/d4/47/5ed4474f-2f35-1bac-9230-cf3eaeb8955a/04_night.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/b1/be/54b1be0c-3c10-3fc2-422c-15fc10bdac03/05_dusk_damage.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/96/ac/9296ac24-a1be-66b8-9401-39384ada9d71/06_stages.png/320x480bb.jpg"
+        ]
       },
       "localArt": "",
-      "source": "googleplay",
-      "parsedAt": "2026-12-03T11:36:54.627Z",
+      "source": "appstore",
+      "parsedAt": "2026-12-04T23:17:01.675Z",
       "verified": true,
       "active": true,
       "validated": "2026-12-04",
