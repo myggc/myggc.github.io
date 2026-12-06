@@ -63,7 +63,7 @@
         "Steam"
       ],
       "engine": "",
-      "price": "$0.99",
+      "price": "$4.99",
       "langs": "English",
       "about": "You guard the gate of a secret society. Every visitor lies, some better than others. Inspect, decide, and live with the consequences of who you let inside.",
       "aboutEn": "",
@@ -82,12 +82,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-11-29T22:40:10.726Z",
+      "parsedAt": "2026-12-06T22:46:34.320Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-11-29"
+      "updated": "2026-12-06"
     },
     {
       "id": "the-seven-enchantments",
