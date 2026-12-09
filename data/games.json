@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "id": "besos-shawarma",
@@ -1865,23 +1865,23 @@
         "steam": "https://store.steampowered.com/app/969330/The_Way_of_Wrath/?curator_clanid=34849725"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/header.jpg?t=1796661803",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/page_bg_raw.jpg?t=1796661803",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/header.jpg?t=1796740972",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/page_bg_raw.jpg?t=1796740972",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_b135bf0d12ff41c9f25c48d7130f70230e2b6a35.600x338.jpg?t=1796661803",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_abd3655457363e5ec4e72d7be91e2385053151af.600x338.jpg?t=1796661803",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_dda2eee5c0a25a36989f21bf0120abe0fd225e85.600x338.jpg?t=1796661803"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_b135bf0d12ff41c9f25c48d7130f70230e2b6a35.600x338.jpg?t=1796740972",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_abd3655457363e5ec4e72d7be91e2385053151af.600x338.jpg?t=1796740972",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_dda2eee5c0a25a36989f21bf0120abe0fd225e85.600x338.jpg?t=1796740972"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-08T05:02:06.156Z",
+      "parsedAt": "2026-12-09T01:52:09.564Z",
       "verified": false,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-09"
     },
     {
       "id": "back-to-the-collis",
@@ -4027,23 +4027,23 @@
         "steam": "https://store.steampowered.com/app/4644500/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/9ad09857d2e804d71c0c67ba47d1ac02df92207f/header.jpg?t=1792605921",
-        "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4644500?t=1792605921",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/9ad09857d2e804d71c0c67ba47d1ac02df92207f/header.jpg?t=1796744786",
+        "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4644500?t=1796744786",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/a7fb15d875ab42a1b2af22987b58fcb2ebeba23b/ss_a7fb15d875ab42a1b2af22987b58fcb2ebeba23b.600x338.jpg?t=1792605921",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/b279ffc78df3dd6a66d03afd183acce6dcdec951/ss_b279ffc78df3dd6a66d03afd183acce6dcdec951.600x338.jpg?t=1792605921",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/cc9b80bad760a06bf8d7419c538a05e91b961b71/ss_cc9b80bad760a06bf8d7419c538a05e91b961b71.600x338.jpg?t=1792605921"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/a7fb15d875ab42a1b2af22987b58fcb2ebeba23b/ss_a7fb15d875ab42a1b2af22987b58fcb2ebeba23b.600x338.jpg?t=1796744786",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/b279ffc78df3dd6a66d03afd183acce6dcdec951/ss_b279ffc78df3dd6a66d03afd183acce6dcdec951.600x338.jpg?t=1796744786",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/cc9b80bad760a06bf8d7419c538a05e91b961b71/ss_cc9b80bad760a06bf8d7419c538a05e91b961b71.600x338.jpg?t=1796744786"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-10-21T20:11:38.591Z",
+      "parsedAt": "2026-12-09T01:53:17.662Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-07",
       "created": "2026-10-07",
-      "updated": "2026-10-21"
+      "updated": "2026-12-09"
     },
     {
       "id": "mainframe-defenders",
