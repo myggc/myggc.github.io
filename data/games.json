@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
     {
       "id": "besos-shawarma",
@@ -1358,8 +1358,7 @@
       "year": 2023,
       "mobile": true,
       "genres": [
-        "simulation",
-        "casual"
+        "simulation"
       ],
       "platforms": [
         "Google Play"
@@ -1380,12 +1379,12 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-11-22T12:35:24.283Z",
+      "parsedAt": "2026-12-10T19:41:37.982Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-11-22"
+      "updated": "2026-12-10"
     },
     {
       "id": "school-driver",
@@ -4008,8 +4007,8 @@
       "studioId": "დავით-ქურასბედიანი",
       "publisherId": "",
       "status": "upcoming",
-      "releaseDate": "2026",
-      "year": 2026,
+      "releaseDate": "2027",
+      "year": 2027,
       "mobile": false,
       "genres": [
         "action",
@@ -4027,23 +4026,23 @@
         "steam": "https://store.steampowered.com/app/4644500/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/9ad09857d2e804d71c0c67ba47d1ac02df92207f/header.jpg?t=1796744786",
-        "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4644500?t=1796744786",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/9ad09857d2e804d71c0c67ba47d1ac02df92207f/header.jpg?t=1796875462",
+        "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4644500?t=1796875462",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/a7fb15d875ab42a1b2af22987b58fcb2ebeba23b/ss_a7fb15d875ab42a1b2af22987b58fcb2ebeba23b.600x338.jpg?t=1796744786",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/b279ffc78df3dd6a66d03afd183acce6dcdec951/ss_b279ffc78df3dd6a66d03afd183acce6dcdec951.600x338.jpg?t=1796744786",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/cc9b80bad760a06bf8d7419c538a05e91b961b71/ss_cc9b80bad760a06bf8d7419c538a05e91b961b71.600x338.jpg?t=1796744786"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/a7fb15d875ab42a1b2af22987b58fcb2ebeba23b/ss_a7fb15d875ab42a1b2af22987b58fcb2ebeba23b.600x338.jpg?t=1796875462",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/b279ffc78df3dd6a66d03afd183acce6dcdec951/ss_b279ffc78df3dd6a66d03afd183acce6dcdec951.600x338.jpg?t=1796875462",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644500/cc9b80bad760a06bf8d7419c538a05e91b961b71/ss_cc9b80bad760a06bf8d7419c538a05e91b961b71.600x338.jpg?t=1796875462"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-09T01:53:17.662Z",
+      "parsedAt": "2026-12-10T19:43:04.539Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-07",
       "created": "2026-10-07",
-      "updated": "2026-12-09"
+      "updated": "2026-12-10"
     },
     {
       "id": "mainframe-defenders",
@@ -4069,7 +4068,7 @@
         "Web"
       ],
       "engine": "Unity",
-      "price": "$0.59",
+      "price": "$5.99",
       "langs": "English, Russian, Hungarian, German, Portuguese - Portugal, French, Italian, Spanish - Spain, Polish, Simplified Chinese, Korean, Japanese, Portuguese - Brazil",
       "about": "MAINFRAME DEFENDERS - Turn-based tactics centered around gear and unit customization. It offers simple combat, high replayability, and tons of loot. Items don't just provide stats boost, but also offer distinct mechanics that can be combined into powerful builds.",
       "aboutEn": "",
@@ -4093,12 +4092,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-11-27T00:36:58.383Z",
+      "parsedAt": "2026-12-10T19:43:06.113Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-11-27"
+      "updated": "2026-12-10"
     },
     {
       "id": "lords-of-ravage",
