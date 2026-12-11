@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "id": "besos-shawarma",
@@ -3975,7 +3975,7 @@
         "Steam"
       ],
       "engine": "Unity",
-      "price": "$9.99",
+      "price": "$14.99",
       "langs": "English, French, German, Spanish - Spain, Russian, Ukrainian, Georgian, Italian",
       "about": "March 1991. Your brother Levan is gone, but his PC still boots and his mailbox still gets work. Fix code for clients, break into servers on a hidden network, write and share your own games on a programmable 90s PC, and follow what he left behind. Desktop or VR.",
       "aboutEn": "",
@@ -3994,12 +3994,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-11-28T13:01:08.258Z",
+      "parsedAt": "2026-12-11T20:54:09.742Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-30",
       "created": "2026-10-07",
-      "updated": "2026-11-28"
+      "updated": "2026-12-11"
     },
     {
       "id": "fearless-crew",
@@ -4500,34 +4500,34 @@
       ],
       "engine": "Godot",
       "price": "Free",
-      "langs": "EN, UK",
-      "about": "Rally Flow is a side-view rally game where the corners are replaced by crests. Your co-driver does not call \"left 3\", the pacenote cards show the shape and the height of the hill ahead, and the co-driver's voice warns you before the big ones. One control: the throttle. Release it and the car brakes. There is no air control, so everything is decided before you take off.\n\nREAD THE ROAD\nTwo cards in the corner of the screen say what is coming: how high the next crest is and how far away it sits. Get the speed right and the car flows over the terrain. Get it wrong and you land on the nose.\n\nHONEST PHYSICS\nWeight, suspension travel, grip on loose gravel, the car is a physics body, not an animation. Damage is tracked separately for the engine, the front end, the wheels, the suspension and the drivetrain; hit hard enough and the stage is over.\n\nCHAMPIONSHIP\nSeven special stages across Ukraine: sunflower fields, pine cuttings, an industrial valley and a field road in a thunderstorm. From SS1 \"Sonyashnyk\" to the Power Stage \"Verkhovyna\", and then the finale \"Chornozem\": heavy rain, deep mud and tires level 2 required. Every stage has bronze, silver and gold target times, and a silver opens the next one.\n\nDUEL\nOne of the stages is a duel: a rival runs a parallel lane beside you, and the HUD shows the gap in real time, section by section. The second leg swaps the tracks, you drive the rival's road, the rival drives yours.\n\nFREE RIDE\nAn endless procedurally generated track with no timer. Same physics, same scoring, no pressure. Pick rain if you like: a wet road and longer braking.\n\nTRICKS AND SCORE\nAir, hill to hill, on the edge, clean risk builds a multiplier. Damage resets it.\n\nGARAGE\nFour rally cars and four upgrade lines: engine, suspension, tires and durability. Coins come from racing, there are no purchases of any kind.\n\nDAY AND NIGHT\nDawn, day, dusk and night. At night the world is only what your headlights reach.\n\nPLAYS FULLY OFFLINE\nNo ads. No in-app purchases. No account. No connection needed to play. Optional gameplay analytics are sent only if you turn them on, and you can turn them off at any time in Settings.\n\nLanguages: English, Ukrainian, German, French, Spanish, Italian, Portuguese (Brazil), Polish, Turkish, Japanese, Korean, Chinese (Simplified).",
+      "langs": "EN, FR, DE, IT, JA, KO, PL, PT, ZH, ES, TR, UK",
+      "about": "Rally Flow is a hill rally seen from the side: instead of corners, the road throws hills at you. Your co-driver calls the next hill before you reach it: how high it is and how dangerous. The real skill is speed control. Too fast over a crest and the car takes off and lands on its nose. Too slow on a steep climb and the engine gives out. Two pedals, gas and brake. There is no air control, so everything is decided before the wheels leave the ground.\n\nREAD THE HILLS\nThe pacenote cards show the shape and height of the next hill and the distance to it, and their color tells you how dangerous it is. Before the worst ones the co-driver warns you by voice and tells you to brake or lift.\n\nCHAMPIONSHIP\nThree seasons in Ukraine: 9 rallies of 2-3 special stages and 8 rivals in the standings. Damage carries over from stage to stage, so between them you visit the service tent: repair the car and pick tires for the weather. Answer the press, keep your promises and fight for the title in a final duel.\n\nHONEST PHYSICS\nWeight, suspension travel, grip on loose gravel and in mud: the car is a physics body, not an animation. Damage is tracked separately for the engine, the front end, the wheels, the suspension and the drivetrain.\n\nCARS AND GARAGE\nFour rally cars from class D to S, including a 4x4 for the mud, and four upgrade lines: engine, suspension, tires and durability. Coins come from racing, there are no purchases. Create your own driver look.\n\nSTAGES AND DUELS\nEvery stage has bronze, silver and gold target times. In a duel the rival drives a parallel lane and the HUD shows the gap live.\n\nFREE RIDE\nAn endless track with no timer. Same physics, no pressure. Rain if you want it.\n\nWEATHER AND TIME OF DAY\nDawn, day, dusk and night, rain, fog and deep mud. At night the world is only what your headlights reach.\n\nPLAYS FULLY OFFLINE\nNo in-app purchases. No account. No connection needed to play. Optional gameplay analytics are sent only if you turn them on, and you can turn them off at any time in Settings.\n\nLanguages: English, Ukrainian, German, French, Spanish, Italian, Portuguese (Brazil), Polish, Turkish, Japanese, Korean, Chinese (Simplified).",
       "aboutEn": "",
       "stores": {
         "googleplay": "https://play.google.com/store/apps/details?id=com.akvdev.rallyflow",
         "appstore": "https://apps.apple.com/us/app/rally-flow/id6838749412"
       },
       "art": {
-        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/31/91/6431912a-a52e-73aa-948c-d8603090cf54/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
-        "hero": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/cc/e0/5bcce0bb-4b20-d73c-10f6-14318f20e857/01_crest.png/320x480bb.jpg",
-        "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/31/91/6431912a-a52e-73aa-948c-d8603090cf54/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/42/d6/8542d659-ebb4-2021-2e1a-1cedb1957d03/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+        "hero": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/dc/d5/80dcd5bd-8735-9a4c-a671-8f819c8e47e4/01_race_crest.png/320x480bb.jpg",
+        "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/42/d6/8542d659-ebb4-2021-2e1a-1cedb1957d03/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
         "shots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/cc/e0/5bcce0bb-4b20-d73c-10f6-14318f20e857/01_crest.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/06/7a/30067a74-c678-4094-1645-a044301f1df6/02_chornozem_rain.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/be/2a/81be2a8b-90fd-9f67-e9d1-5153afac1131/03_duel.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/d4/47/5ed4474f-2f35-1bac-9230-cf3eaeb8955a/04_night.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/b1/be/54b1be0c-3c10-3fc2-422c-15fc10bdac03/05_dusk_damage.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/96/ac/9296ac24-a1be-66b8-9401-39384ada9d71/06_stages.png/320x480bb.jpg"
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/dc/d5/80dcd5bd-8735-9a4c-a671-8f819c8e47e4/01_race_crest.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/fa/b5/97fab544-2871-baac-8be8-1bfc89accffd/02_service_tent.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/c0/1b/43c01bd4-fbb0-458e-883c-c8488a8e4178/03_service_after_stage.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/55/c6/9055c63f-3e9e-7b81-25af-75a288f4f7dc/04_tyres.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/f9/d0/a9f9d0d5-c7bc-8650-e043-5a9a4880c61a/05_garage_arvo_s7.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/48/28/374828f1-8716-70ff-2682-402807c67750/06_garage_bruma_t4.png/320x480bb.jpg"
         ]
       },
       "localArt": "",
       "source": "appstore",
-      "parsedAt": "2026-12-04T23:17:01.675Z",
+      "parsedAt": "2026-12-11T20:54:26.533Z",
       "verified": true,
       "active": true,
       "validated": "2026-12-04",
       "created": "2026-12-04",
-      "updated": "2026-12-04"
+      "updated": "2026-12-11"
     }
   ]
 }
