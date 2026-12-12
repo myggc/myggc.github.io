@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
     {
       "id": "besos-shawarma",
@@ -1358,7 +1358,8 @@
       "year": 2023,
       "mobile": true,
       "genres": [
-        "simulation"
+        "simulation",
+        "casual"
       ],
       "platforms": [
         "Google Play"
@@ -1379,12 +1380,12 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-12-10T19:41:37.982Z",
+      "parsedAt": "2026-12-12T19:39:48.279Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-12-10"
+      "updated": "2026-12-12"
     },
     {
       "id": "school-driver",
@@ -3975,7 +3976,7 @@
         "Steam"
       ],
       "engine": "Unity",
-      "price": "$14.99",
+      "price": "$5.99",
       "langs": "English, French, German, Spanish - Spain, Russian, Ukrainian, Georgian, Italian",
       "about": "March 1991. Your brother Levan is gone, but his PC still boots and his mailbox still gets work. Fix code for clients, break into servers on a hidden network, write and share your own games on a programmable 90s PC, and follow what he left behind. Desktop or VR.",
       "aboutEn": "",
@@ -3994,12 +3995,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-11T20:54:09.742Z",
+      "parsedAt": "2026-12-12T19:42:16.030Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-30",
       "created": "2026-10-07",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "id": "fearless-crew",
