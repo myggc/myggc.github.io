@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {
       "id": "besos-shawarma",
@@ -4083,22 +4083,22 @@
         "web": "https://www.syntheticdomain.com/portfolio/mainframedefenders"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/header.jpg?t=1795458596",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/767947cadadf7aa1ad348c605f3ecb30455fce15/page_bg_raw.jpg?t=1795458596",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/header.jpg?t=1797149617",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/767947cadadf7aa1ad348c605f3ecb30455fce15/page_bg_raw.jpg?t=1797149617",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/ss_f0090674133726c198bf0ac8082a5d588fcc23fa.600x338.jpg?t=1795458596",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/ss_d1286a370bd8471bbc2fb52e15cc7796305f7bd1.600x338.jpg?t=1795458596",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/ss_b0b10e4a97d31f2e1659ba487bed92267097eec7.600x338.jpg?t=1795458596"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/ss_f0090674133726c198bf0ac8082a5d588fcc23fa.600x338.jpg?t=1797149617",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/ss_d1286a370bd8471bbc2fb52e15cc7796305f7bd1.600x338.jpg?t=1797149617",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184810/ss_b0b10e4a97d31f2e1659ba487bed92267097eec7.600x338.jpg?t=1797149617"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-10T19:43:06.113Z",
+      "parsedAt": "2026-12-13T19:06:21.340Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-12-10"
+      "updated": "2026-12-13"
     },
     {
       "id": "lords-of-ravage",
@@ -4179,22 +4179,22 @@
         "web": "https://www.syntheticdomain.com/portfolio/thebunkernotes"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1796408036",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1796408036",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1797150066",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1797150066",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1796408036",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1796408036",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1796408036"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1797150066",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1797150066",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1797150066"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-04T23:16:50.750Z",
+      "parsedAt": "2026-12-13T19:06:24.003Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-12-04"
+      "updated": "2026-12-13"
     },
     {
       "id": "aim-war-protocol",
@@ -4224,22 +4224,22 @@
         "steam": "https://store.steampowered.com/app/1171340/AIM_War_Protocol"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/410a613395dc2fda424a0b4dbcb6f8ac26435d44/header.jpg?t=1796554696",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/page_bg_raw.jpg?t=1796554696",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/410a613395dc2fda424a0b4dbcb6f8ac26435d44/header.jpg?t=1797183137",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/page_bg_raw.jpg?t=1797183137",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/0fe86162ec6f148afdee3ec79bf947e0e086bffd/ss_0fe86162ec6f148afdee3ec79bf947e0e086bffd.600x338.jpg?t=1796554696",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/1780627d9cadd98a2e2aef298887e02284210be9/ss_1780627d9cadd98a2e2aef298887e02284210be9.600x338.jpg?t=1796554696",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/84769bd12f36b094dd9bab461e6f8b247b0e5ee8/ss_84769bd12f36b094dd9bab461e6f8b247b0e5ee8.600x338.jpg?t=1796554696"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/0fe86162ec6f148afdee3ec79bf947e0e086bffd/ss_0fe86162ec6f148afdee3ec79bf947e0e086bffd.600x338.jpg?t=1797183137",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/1780627d9cadd98a2e2aef298887e02284210be9/ss_1780627d9cadd98a2e2aef298887e02284210be9.600x338.jpg?t=1797183137",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/84769bd12f36b094dd9bab461e6f8b247b0e5ee8/ss_84769bd12f36b094dd9bab461e6f8b247b0e5ee8.600x338.jpg?t=1797183137"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-06T13:31:41.407Z",
+      "parsedAt": "2026-12-13T19:06:25.341Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-12-06"
+      "updated": "2026-12-13"
     },
     {
       "id": "realms-of-eternity",
