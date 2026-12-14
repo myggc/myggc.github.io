@@ -1,0 +1,51 @@
+name: Check the live site
+
+# GitHub Pages can report a deploy as successful while serving some of its files
+# empty: on 2026-12-13, 33 of the site's 94 files, the home page among them,
+# answered "200 OK" with nothing in them, and the site looked broken until the
+# deploy was run again. After every deploy, and every two hours in case that
+# event is missed, this compares what myggc.ge serves with the commit it was
+# built from and, if anything differs, runs the deploy again (at most three
+# times per commit). If that does not help, the run fails and shows red.
+# Details in scripts/check-pages.mjs.
+
+on:
+  workflow_run:
+    # GitHub's own Pages workflow; its runs are named "pages build and deployment".
+    workflows: ["pages-build-deployment", "pages build and deployment"]
+    types: [completed]
+  schedule:
+    - cron: "41 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: "Only report, never redeploy"
+        type: boolean
+        default: false
+
+permissions:
+  actions: write       # re-run the Pages deploy
+  contents: read
+  deployments: read    # how many times a commit has already been published
+  pages: write         # ask Pages for a new build when a re-run is not possible
+
+concurrency:
+  group: check-pages
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Compare the site with its commit, redeploy if broken
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          CHECK_ONLY: ${{ inputs.check_only && '--check' || '' }}
+        run: node scripts/check-pages.mjs $CHECK_ONLY

@@ -117,6 +117,18 @@ A game with a store link keeps itself up to date:
 Steam uses the storefront API; itch.io, App Store, Google Play and the console
 stores are read from their Open Graph tags.
 
+## Live site check
+
+GitHub Pages can report a deploy as successful while serving some files empty
+(on 2026-12-13, 33 files including the home page). `scripts/check-pages.mjs`
+compares every address on myggc.ge with the commit it was built from, and
+`.github/workflows/check-pages.yml` runs it after each deploy and every two
+hours. If anything differs it runs the deploy again, at most three times per
+commit; if the site is still wrong after that, the run fails and shows red in
+the Actions tab. To check by hand: Actions → Check the live site → Run workflow
+(tick "Only report" to look without redeploying), or
+`node scripts/check-pages.mjs --check` locally.
+
 ## Folders
 
 ```
@@ -128,7 +140,7 @@ assets/js/      ggc-core.js    data, store parsing, submission delivery
                 i18n.js        Georgian → English dictionary
 data/           companies.json, games.json, site.json, news.json, i18n.json, schema.md
 posts/          one markdown file per news post, plus its share page
-scripts/        refresh-stores.mjs
+scripts/        refresh-stores.mjs, check-pages.mjs
 worker/         optional submission relay
 images/games/   game art          images/logos/     studio logos
 images/events/  past-event photos images/team/      team photos
