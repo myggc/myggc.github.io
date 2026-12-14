@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "besos-shawarma",
@@ -106,7 +106,7 @@
         "Steam"
       ],
       "engine": "",
-      "price": "$1.99",
+      "price": "$9.99",
       "langs": "English, Russian, Georgian",
       "about": "A first-person folk horror story about a scammer exorcist priest trapped in a cursed 19th-century village. Investigate the seven deadly sins by day and survive the forest spirits that hunt you at night.",
       "aboutEn": "",
@@ -125,12 +125,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-08T05:01:05.222Z",
+      "parsedAt": "2026-12-14T20:52:53.508Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-14"
     },
     {
       "id": "glass-cannon",
@@ -1358,8 +1358,7 @@
       "year": 2023,
       "mobile": true,
       "genres": [
-        "simulation",
-        "casual"
+        "simulation"
       ],
       "platforms": [
         "Google Play"
@@ -1380,12 +1379,12 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-12-12T19:39:48.279Z",
+      "parsedAt": "2026-12-14T20:53:42.631Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-12-12"
+      "updated": "2026-12-14"
     },
     {
       "id": "school-driver",
@@ -2899,7 +2898,7 @@
         "Steam"
       ],
       "engine": "",
-      "price": "$0.99",
+      "price": "$9.99",
       "langs": "English, French, Italian, German, Spanish - Spain, Dutch, Japanese, Polish, Portuguese - Portugal, Russian",
       "about": "Grab your favorite car, tune it, challenge players in Online Drift battles and become a DRIFT KING!",
       "aboutEn": "",
@@ -2919,12 +2918,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-01T06:53:58.413Z",
+      "parsedAt": "2026-12-14T20:54:35.339Z",
       "verified": false,
       "active": true,
       "validated": "",
       "created": "2026-10-02",
-      "updated": "2026-12-01"
+      "updated": "2026-12-14"
     },
     {
       "id": "alter-world",
@@ -2942,7 +2941,7 @@
         "Steam"
       ],
       "engine": "",
-      "price": "$0.49",
+      "price": "$4.99",
       "langs": "English, French, Italian, German, Spanish - Spain, Czech, Dutch, Hungarian, Polish, Portuguese - Portugal, Russian, Romanian",
       "about": "Enter the Alter World, a mysterious parallel reality where the rules are different and every step brings new challenges. Inspired by Stephen King's The Dark Tower, Alter World is a 2D platformer built around a unique mechanic that allows you to switch between two realities at any time to overcome obstacles, solve puzzles, and progress...",
       "aboutEn": "",
@@ -2961,12 +2960,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-01T06:53:59.685Z",
+      "parsedAt": "2026-12-14T20:54:36.656Z",
       "verified": false,
       "active": true,
       "validated": "",
       "created": "2026-10-02",
-      "updated": "2026-12-01"
+      "updated": "2026-12-14"
     },
     {
       "id": "circularity",
@@ -2985,7 +2984,7 @@
         "Steam"
       ],
       "engine": "",
-      "price": "$0.49",
+      "price": "$4.99",
       "langs": "English",
       "about": "Relaxing puzzle with interesting game mechanics - bring your character to the final portal which will transit you to the next level. You will need to move straight, avoid obstacles, jump through portals, ricochet from walls and a lot more.",
       "aboutEn": "",
@@ -3004,12 +3003,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-01T06:54:00.967Z",
+      "parsedAt": "2026-12-14T20:54:37.969Z",
       "verified": false,
       "active": true,
       "validated": "",
       "created": "2026-10-02",
-      "updated": "2026-12-01"
+      "updated": "2026-12-14"
     },
     {
       "id": "slice",
@@ -4123,7 +4122,7 @@
         "Epic Games"
       ],
       "engine": "Unity",
-      "price": "$4.99",
+      "price": "$9.99",
       "langs": "English, French, German, Spanish - Spain, Portuguese - Brazil, Simplified Chinese, Korean, Polish, Russian, Turkish, Japanese, Traditional Chinese",
       "about": "Become the Final Boss! Play any way you want, combine followers from different factions, and win spectacular turn-based battles. Expand your Empire of Darkness and seek a powerful artifact that can change the fate of the world.",
       "aboutEn": "",
@@ -4145,16 +4144,16 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-04T23:16:49.317Z",
+      "parsedAt": "2026-12-14T20:55:12.495Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-12-04"
+      "updated": "2026-12-14"
     },
     {
       "id": "the-bunker-notes-horror-drama-visual-novel",
-      "name": "The Bunker Notes - Horror/Drama Visual Novel",
+      "name": "The Bunker Notes - Novel/Horror/Drama",
       "studioId": "i-e-aleksei-beliakov",
       "publisherId": "",
       "status": "released",
@@ -4179,22 +4178,22 @@
         "web": "https://www.syntheticdomain.com/portfolio/thebunkernotes"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1797150066",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1797150066",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/ef663fc3f908d09ae3f6e7595b7abad8c8a861b0/header.jpg?t=1797243807",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/9b63ef4f7dd5988153193dac383db21bb62ca629/page_bg_raw.jpg?t=1797243807",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1797150066",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1797150066",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1797150066"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/e64c24deff560a6b27ed9c8d2940da736427264b/ss_e64c24deff560a6b27ed9c8d2940da736427264b.600x338.jpg?t=1797243807",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2/ss_cf24495b40c1590bc5c1f5618e64cec3b0a1ddc2.600x338.jpg?t=1797243807",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811190/89d1b2b6d008ac14459ab48f0f3c2c5d263cff48/ss_89d1b2b6d008ac14459ab48f0f3c2c5d263cff48.600x338.jpg?t=1797243807"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-13T19:06:24.003Z",
+      "parsedAt": "2026-12-14T20:55:13.864Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
     },
     {
       "id": "aim-war-protocol",
