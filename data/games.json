@@ -1126,8 +1126,8 @@
       "studioId": "dasi-games",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "Dec 4, 2025",
-      "year": 2025,
+      "releaseDate": "Jul 26, 2023",
+      "year": 2023,
       "mobile": true,
       "genres": [
         "simulation"
@@ -1151,7 +1151,7 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-12-16T15:24:03.060Z",
+      "parsedAt": "2026-12-16T23:03:15.522Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
@@ -1582,7 +1582,7 @@
       "studioId": "dasi-games",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "Jan 21, 2023",
+      "releaseDate": "Jan 17, 2023",
       "year": 2023,
       "mobile": true,
       "genres": [
@@ -1607,7 +1607,7 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-12-16T15:24:19.388Z",
+      "parsedAt": "2026-12-16T23:03:31.395Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
@@ -2084,8 +2084,8 @@
       "studioId": "black-room-games",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "May 10, 2022",
-      "year": 2022,
+      "releaseDate": "Mar 29, 2021",
+      "year": 2021,
       "mobile": true,
       "genres": [
         "casual"
@@ -2109,7 +2109,7 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-12-16T15:24:37.544Z",
+      "parsedAt": "2026-12-16T23:03:48.905Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-07",
@@ -2288,23 +2288,23 @@
         "steam": "https://store.steampowered.com/app/5219000/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/f9d1eef224875e464851759d05a3bfb3e1cc053e/header.jpg?t=1796230387",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/4fa708e13e9dde01c2f4aae924c76db4e7e1e95a/page_bg_raw.jpg?t=1796230387",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/f9d1eef224875e464851759d05a3bfb3e1cc053e/header.jpg?t=1797446447",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/4fa708e13e9dde01c2f4aae924c76db4e7e1e95a/page_bg_raw.jpg?t=1797446447",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/35a73bb18d8a23371d49b6d19582318daa982080/ss_35a73bb18d8a23371d49b6d19582318daa982080.600x338.jpg?t=1796230387",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/546871da28efffae5ffb810f6bdf075a16ecea39/ss_546871da28efffae5ffb810f6bdf075a16ecea39.600x338.jpg?t=1796230387",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/40f04e79f2b5f926364f52e7b7e66b178fce344c/ss_40f04e79f2b5f926364f52e7b7e66b178fce344c.600x338.jpg?t=1796230387"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/35a73bb18d8a23371d49b6d19582318daa982080/ss_35a73bb18d8a23371d49b6d19582318daa982080.600x338.jpg?t=1797446447",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/546871da28efffae5ffb810f6bdf075a16ecea39/ss_546871da28efffae5ffb810f6bdf075a16ecea39.600x338.jpg?t=1797446447",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219000/40f04e79f2b5f926364f52e7b7e66b178fce344c/ss_40f04e79f2b5f926364f52e7b7e66b178fce344c.600x338.jpg?t=1797446447"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-03T18:10:19.719Z",
+      "parsedAt": "2026-12-16T23:03:54.312Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-20",
       "created": "2026-09-20",
-      "updated": "2026-12-03"
+      "updated": "2026-12-16"
     },
     {
       "id": "the-liftman",
@@ -3718,7 +3718,7 @@
       "studioId": "appidea",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "Aug 4, 2023",
+      "releaseDate": "Oct 12, 2023",
       "year": 2023,
       "mobile": true,
       "genres": [
@@ -3743,7 +3743,7 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-12-16T15:25:35.803Z",
+      "parsedAt": "2026-12-16T23:04:40.896Z",
       "verified": false,
       "active": true,
       "validated": "",
@@ -3930,7 +3930,7 @@
         "Steam"
       ],
       "engine": "",
-      "price": "$1.19",
+      "price": "$7.99",
       "langs": "English",
       "about": "Three table sports simulator in one game! Play Foosball, Ping pong and Air hockey with your friends and other people from around the world. Meet them in different places with various avatars and have fun together :)",
       "aboutEn": "",
@@ -3949,12 +3949,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-03T18:11:11.807Z",
+      "parsedAt": "2026-12-16T23:04:47.913Z",
       "verified": false,
       "active": true,
       "validated": "2026-10-06",
       "created": "2026-10-06",
-      "updated": "2026-12-03"
+      "updated": "2026-12-16"
     },
     {
       "id": "retro-coder-2000",
