@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "items": [
     {
       "id": "besos-shawarma",
@@ -2631,29 +2631,29 @@
       "engine": "",
       "price": "",
       "langs": "English",
-      "about": "AB AETERNO is a story-driven hardcore survival experience with both well known and brand new survival mechanics designed and polished for VR from the ground up.",
+      "about": "Hardcore VR survival in a Zone that lives without you. Soldiers, monsters and a spreading infestation fight their own war while you strip and clean your guns part by part, cook over a fire, hunt anomalies and try to survive the night. Built for PCVR from the ground up.",
       "aboutEn": "",
       "stores": {
         "steam": "https://store.steampowered.com/app/1625630/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/header.jpg?t=1764076011",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/page_bg_raw.jpg?t=1764076011",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/b35590d24ebee9be10258f84fffce1c5577920b1/header.jpg?t=1797345470",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/f5662f1e81e6b0a49c7b6bff2714dc966e727ad7/page_bg_raw.jpg?t=1797345470",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/ss_414b81896cd4983b57d325b43d16376c177e6507.600x338.jpg?t=1764076011",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/ss_b849f98e6ad60b6c63ef4787a7ef53f2f4441b16.600x338.jpg?t=1764076011",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/ss_81a3c7e9c743beaedc8306fdcb2b2af032694e3a.600x338.jpg?t=1764076011"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/c233e8bf8b9ca5928ebc96fea3a29ea07c8436c5/ss_c233e8bf8b9ca5928ebc96fea3a29ea07c8436c5.600x338.jpg?t=1797345470",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/1480f079bc9271495cc317de49d62f80ec6a99b2/ss_1480f079bc9271495cc317de49d62f80ec6a99b2.600x338.jpg?t=1797345470",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625630/9e69e550dc2ee662c8866b03ba7cb91f8cfb4963/ss_9e69e550dc2ee662c8866b03ba7cb91f8cfb4963.600x338.jpg?t=1797345470"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-10-02T12:00:00.000Z",
+      "parsedAt": "2026-12-16T00:23:23.556Z",
       "verified": false,
       "active": true,
       "validated": "",
       "created": "2026-10-02",
-      "updated": "2026-10-02"
+      "updated": "2026-12-16"
     },
     {
       "id": "the-blade-of-scodfolia",
