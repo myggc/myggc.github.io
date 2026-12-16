@@ -1126,8 +1126,8 @@
       "studioId": "dasi-games",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "Jul 26, 2023",
-      "year": 2023,
+      "releaseDate": "Dec 4, 2025",
+      "year": 2025,
       "mobile": true,
       "genres": [
         "simulation"
@@ -1151,12 +1151,12 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "",
+      "parsedAt": "2026-12-16T15:24:03.060Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-09-06"
+      "updated": "2026-12-16"
     },
     {
       "id": "attack-and-loot",
@@ -1582,7 +1582,7 @@
       "studioId": "dasi-games",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "Jan 17, 2023",
+      "releaseDate": "Jan 21, 2023",
       "year": 2023,
       "mobile": true,
       "genres": [
@@ -1607,12 +1607,12 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "",
+      "parsedAt": "2026-12-16T15:24:19.388Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-09-06"
+      "updated": "2026-12-16"
     },
     {
       "id": "highway-officer",
@@ -2084,8 +2084,8 @@
       "studioId": "black-room-games",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "Mar 29, 2021",
-      "year": 2021,
+      "releaseDate": "May 10, 2022",
+      "year": 2022,
       "mobile": true,
       "genres": [
         "casual"
@@ -2109,12 +2109,12 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "",
+      "parsedAt": "2026-12-16T15:24:37.544Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-07",
       "created": "2026-09-07",
-      "updated": "2026-09-07"
+      "updated": "2026-12-16"
     },
     {
       "id": "geogap",
@@ -3718,7 +3718,7 @@
       "studioId": "appidea",
       "publisherId": "",
       "status": "released",
-      "releaseDate": "Oct 12, 2023",
+      "releaseDate": "Aug 4, 2023",
       "year": 2023,
       "mobile": true,
       "genres": [
@@ -3743,12 +3743,12 @@
       },
       "localArt": "",
       "source": "googleplay",
-      "parsedAt": "2026-10-02T10:38:38.061Z",
+      "parsedAt": "2026-12-16T15:25:35.803Z",
       "verified": false,
       "active": true,
       "validated": "",
       "created": "2026-10-02",
-      "updated": "2026-10-02"
+      "updated": "2026-12-16"
     },
     {
       "id": "snakes-vs-bricks",
