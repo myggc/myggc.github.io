@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "besos-shawarma",
@@ -4508,9 +4508,9 @@
         "appstore": "https://apps.apple.com/us/app/rally-flow/id6838749412"
       },
       "art": {
-        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/42/d6/8542d659-ebb4-2021-2e1a-1cedb1957d03/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+        "capsule": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/ee/f0/8deef0f7-6eb2-a5b6-a0b4-d37e81b000bb/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
         "hero": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/dc/d5/80dcd5bd-8735-9a4c-a671-8f819c8e47e4/01_race_crest.png/320x480bb.jpg",
-        "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/42/d6/8542d659-ebb4-2021-2e1a-1cedb1957d03/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+        "portrait": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/ee/f0/8deef0f7-6eb2-a5b6-a0b4-d37e81b000bb/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
         "shots": [
           "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/dc/d5/80dcd5bd-8735-9a4c-a671-8f819c8e47e4/01_race_crest.png/320x480bb.jpg",
           "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/fa/b5/97fab544-2871-baac-8be8-1bfc89accffd/02_service_tent.png/320x480bb.jpg",
@@ -4522,12 +4522,12 @@
       },
       "localArt": "",
       "source": "appstore",
-      "parsedAt": "2026-12-11T20:54:26.533Z",
+      "parsedAt": "2026-12-18T10:35:06.992Z",
       "verified": true,
       "active": true,
       "validated": "2026-12-04",
       "created": "2026-12-04",
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     }
   ]
 }
