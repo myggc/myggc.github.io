@@ -1864,23 +1864,23 @@
         "steam": "https://store.steampowered.com/app/969330/The_Way_of_Wrath/?curator_clanid=34849725"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/header.jpg?t=1797516138",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/page_bg_raw.jpg?t=1797516138",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/header.jpg?t=1797606547",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/page_bg_raw.jpg?t=1797606547",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_b135bf0d12ff41c9f25c48d7130f70230e2b6a35.600x338.jpg?t=1797516138",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_abd3655457363e5ec4e72d7be91e2385053151af.600x338.jpg?t=1797516138",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_dda2eee5c0a25a36989f21bf0120abe0fd225e85.600x338.jpg?t=1797516138"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_b135bf0d12ff41c9f25c48d7130f70230e2b6a35.600x338.jpg?t=1797606547",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_abd3655457363e5ec4e72d7be91e2385053151af.600x338.jpg?t=1797606547",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969330/ss_dda2eee5c0a25a36989f21bf0120abe0fd225e85.600x338.jpg?t=1797606547"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-17T20:35:04.493Z",
+      "parsedAt": "2026-12-18T20:32:14.301Z",
       "verified": false,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "back-to-the-collis",
@@ -3975,7 +3975,7 @@
         "Steam"
       ],
       "engine": "Unity",
-      "price": "$5.99",
+      "price": "$9.99",
       "langs": "English, French, German, Spanish - Spain, Russian, Ukrainian, Georgian, Italian",
       "about": "March 1991. Your brother Levan is gone, but his PC still boots and his mailbox still gets work. Fix code for clients, break into servers on a hidden network, write and share your own games on a programmable 90s PC, and follow what he left behind. Desktop or VR.",
       "aboutEn": "",
@@ -3994,12 +3994,12 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-12T19:42:16.030Z",
+      "parsedAt": "2026-12-18T20:33:20.402Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-30",
       "created": "2026-10-07",
-      "updated": "2026-12-12"
+      "updated": "2026-12-18"
     },
     {
       "id": "fearless-crew",
