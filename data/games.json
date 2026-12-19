@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "id": "besos-shawarma",
@@ -4223,22 +4223,22 @@
         "steam": "https://store.steampowered.com/app/1171340/AIM_War_Protocol"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/410a613395dc2fda424a0b4dbcb6f8ac26435d44/header.jpg?t=1797183137",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/page_bg_raw.jpg?t=1797183137",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/410a613395dc2fda424a0b4dbcb6f8ac26435d44/header.jpg?t=1797681580",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/page_bg_raw.jpg?t=1797681580",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/0fe86162ec6f148afdee3ec79bf947e0e086bffd/ss_0fe86162ec6f148afdee3ec79bf947e0e086bffd.600x338.jpg?t=1797183137",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/1780627d9cadd98a2e2aef298887e02284210be9/ss_1780627d9cadd98a2e2aef298887e02284210be9.600x338.jpg?t=1797183137",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/84769bd12f36b094dd9bab461e6f8b247b0e5ee8/ss_84769bd12f36b094dd9bab461e6f8b247b0e5ee8.600x338.jpg?t=1797183137"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/0fe86162ec6f148afdee3ec79bf947e0e086bffd/ss_0fe86162ec6f148afdee3ec79bf947e0e086bffd.600x338.jpg?t=1797681580",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/1780627d9cadd98a2e2aef298887e02284210be9/ss_1780627d9cadd98a2e2aef298887e02284210be9.600x338.jpg?t=1797681580",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171340/84769bd12f36b094dd9bab461e6f8b247b0e5ee8/ss_84769bd12f36b094dd9bab461e6f8b247b0e5ee8.600x338.jpg?t=1797681580"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-13T19:06:25.341Z",
+      "parsedAt": "2026-12-19T19:52:23.551Z",
       "verified": true,
       "active": true,
       "validated": "2026-10-31",
       "created": "2026-10-31",
-      "updated": "2026-12-13"
+      "updated": "2026-12-19"
     },
     {
       "id": "realms-of-eternity",
