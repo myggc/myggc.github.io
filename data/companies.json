@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-20",
   "items": [
     {
       "id": "madmoa",
@@ -307,27 +307,33 @@
       "regId": "431956449",
       "city": "თბილისი",
       "founded": "2024-04-12",
-      "size": "3-5",
+      "size": "1-2",
       "roles": [
         "developer"
       ],
-      "website": "https://www.sollerstech.com/",
-      "email": "sollerstech.com@gmail.com",
+      "website": "https://sollerstech.com/",
+      "country": "",
+      "email": "info@sollerstech.com",
       "contact": "",
       "about": "ინდი სტუდია",
       "aboutEn": "indie studio",
       "logo": "https://avatars.fastly.steamstatic.com/2e4282e77e9c8381c02c05b97ea23f44066cc784_full.jpg",
       "links": {
+        "facebook": "https://www.facebook.com/SollersTech",
+        "instagram": "https://www.instagram.com/sollerstech/",
+        "linkedin": "https://www.linkedin.com/company/sollerstech",
         "youtube": "https://www.youtube.com/@sollerstech",
-        "x": "https://x.com/BackToTheCollis",
+        "x": "https://x.com/sollerstech",
         "discord": "https://discord.gg/sfV3x5eTqv",
-        "steam": "https://store.steampowered.com/developer/sollerstech"
+        "tiktok": "https://www.tiktok.com/@sollerstech",
+        "steam": "https://store.steampowered.com/developer/sollerstech",
+        "itch": "https://sollerstech.itch.io/"
       },
       "verified": false,
       "active": true,
-      "validated": "2026-09-06",
+      "validated": "2026-12-20",
       "created": "2026-09-06",
-      "updated": "2026-09-06"
+      "updated": "2026-12-20"
     },
     {
       "id": "შპს-ჯორჯიან-გეიმ-ქომიუნითი",
@@ -948,7 +954,7 @@
       "legal": "VR KEMONO",
       "regId": "307078517",
       "city": "საზღვარგარეთ",
-      "founded": 0,
+      "founded": "2020-01-01",
       "size": "1-2",
       "roles": [
         "developer",
@@ -960,6 +966,7 @@
         "codev"
       ],
       "website": "https://www.vrkemono.com/",
+      "country": "LT",
       "email": "kokrashvili@gmail.com",
       "contact": "",
       "about": "VRKemono, MB",
@@ -967,13 +974,14 @@
       "logo": "images/logos/irakli-kokrashvili.jpg?v=1790937518061",
       "links": {
         "facebook": "https://www.facebook.com/gaming/VRKemono",
-        "youtube": "https://www.youtube.com/@VRKemono"
+        "youtube": "https://www.youtube.com/@VRKemono",
+        "twitch": "https://www.twitch.tv/abnormalia"
       },
       "verified": false,
       "active": true,
-      "validated": "2026-11-07",
+      "validated": "2026-12-20",
       "created": "2026-10-02",
-      "updated": "2026-11-07"
+      "updated": "2026-12-20"
     },
     {
       "id": "დავით-ქურასბედიანი",

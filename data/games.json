@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "id": "besos-shawarma",
@@ -2631,7 +2631,7 @@
       "engine": "",
       "price": "",
       "langs": "English",
-      "about": "Hardcore VR survival in a Zone that lives without you. Soldiers, monsters and a spreading infestation fight their own war while you strip and clean your guns part by part, cook over a fire, hunt anomalies and try to survive the night. Built for PCVR from the ground up.",
+      "about": "AB AETERNO is a story-driven hardcore survival experience with both well known and brand new survival mechanics designed and polished for VR from the ground up.",
       "aboutEn": "",
       "stores": {
         "steam": "https://store.steampowered.com/app/1625630/"
@@ -2651,9 +2651,9 @@
       "parsedAt": "2026-12-16T00:23:23.556Z",
       "verified": false,
       "active": true,
-      "validated": "",
+      "validated": "2026-12-20",
       "created": "2026-10-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "the-blade-of-scodfolia",
