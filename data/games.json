@@ -2631,7 +2631,7 @@
       "engine": "",
       "price": "",
       "langs": "English",
-      "about": "AB AETERNO is a story-driven hardcore survival experience with both well known and brand new survival mechanics designed and polished for VR from the ground up.",
+      "about": "Hardcore VR survival in a Zone that lives without you. Soldiers, monsters and a spreading infestation fight their own war while you strip and clean your guns part by part, cook over a fire, hunt anomalies and try to survive the night. Built for PCVR from the ground up.",
       "aboutEn": "",
       "stores": {
         "steam": "https://store.steampowered.com/app/1625630/"
@@ -2648,7 +2648,7 @@
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-16T00:23:23.556Z",
+      "parsedAt": "2026-12-20T20:08:10.645Z",
       "verified": false,
       "active": true,
       "validated": "2026-12-20",
@@ -4535,7 +4535,7 @@
       "studioId": "thegreatman",
       "publisherId": "",
       "status": "upcoming",
-      "releaseDate": "2027-04-06",
+      "releaseDate": "Apr 6, 2027",
       "year": 2027,
       "mobile": false,
       "genres": [
@@ -4558,17 +4558,17 @@
         "steam": "https://store.steampowered.com/app/2227480/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/5f7e1c96d2555de27c05c75f89f0b53fd77659cd/header.jpg?t=1795125559",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/5f595bbf801268aab27eb99aad6f3dc5db34089d/page_bg_raw.jpg?t=1795125559",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/5f7e1c96d2555de27c05c75f89f0b53fd77659cd/header.jpg?t=1797643534",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/5f595bbf801268aab27eb99aad6f3dc5db34089d/page_bg_raw.jpg?t=1797643534",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/b509ab6c77e87647bc9940283bf66aec906f80d9/ss_b509ab6c77e87647bc9940283bf66aec906f80d9.600x338.jpg?t=1795125559",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/f93a844d7b912dd3793c7e8a30e5fb3aed22709f/ss_f93a844d7b912dd3793c7e8a30e5fb3aed22709f.600x338.jpg?t=1795125559",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/8a01114354982c8dedea277678ab279486dbb7b2/ss_8a01114354982c8dedea277678ab279486dbb7b2.600x338.jpg?t=1795125559"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/b509ab6c77e87647bc9940283bf66aec906f80d9/ss_b509ab6c77e87647bc9940283bf66aec906f80d9.600x338.jpg?t=1797643534",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/f93a844d7b912dd3793c7e8a30e5fb3aed22709f/ss_f93a844d7b912dd3793c7e8a30e5fb3aed22709f.600x338.jpg?t=1797643534",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227480/8a01114354982c8dedea277678ab279486dbb7b2/ss_8a01114354982c8dedea277678ab279486dbb7b2.600x338.jpg?t=1797643534"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-12-07T20:26:27.633Z",
+      "parsedAt": "2026-12-20T20:12:15.547Z",
       "verified": true,
       "active": true,
       "validated": "2026-12-20",
