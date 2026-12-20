@@ -1177,6 +1177,93 @@
       "validated": "2026-12-04",
       "created": "2026-12-04",
       "updated": "2026-12-04"
+    },
+    {
+      "id": "hellhame-games",
+      "kind": "team",
+      "name": "HellHame Games",
+      "legal": "Hellhame Games",
+      "regId": "",
+      "city": "თბილისი",
+      "founded": "2024-05-20",
+      "size": "3-5",
+      "roles": [],
+      "website": "",
+      "country": "",
+      "email": "hellhamegames@gmail.com",
+      "contact": "",
+      "about": "ქართული გეიმ დევ გუნდი ",
+      "aboutEn": "Georgian game dev team",
+      "logo": "",
+      "links": {
+        "instagram": "https://www.instagram.com/hellhamegamesofficial/",
+        "tiktok": "https://www.tiktok.com/@hellhamegames",
+        "appstore": "https://apps.apple.com/us/developer/teimuraz-megrelidze/id1875373430",
+        "googleplay": "https://play.google.com/store/apps/developer?id=HELLHAME+GAMES&hl=en"
+      },
+      "verified": true,
+      "active": true,
+      "validated": "2026-12-20",
+      "created": "2026-12-20",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "ghostdevgames",
+      "kind": "team",
+      "name": "GhostDevGames",
+      "legal": "GhostDevGames",
+      "regId": "",
+      "city": "თბილისი",
+      "founded": "2026-12-13",
+      "size": "1-2",
+      "roles": [],
+      "website": "",
+      "country": "",
+      "email": "nika.qvarcxava15@gmail.com",
+      "contact": "",
+      "about": "სოლო გეიმ დეველოპერი გუნდით მაგრამ სოლოც",
+      "aboutEn": "Solo game developer with team but also solo",
+      "logo": "",
+      "links": {
+        "instagram": "https://www.instagram.com/ghostdevgames/",
+        "linkedin": "https://www.linkedin.com/in/nika-kvartskhava-0282b4217/",
+        "youtube": "https://www.youtube.com/@ghost-dev141",
+        "itch": "https://ghostdevgames-141.itch.io/"
+      },
+      "verified": true,
+      "active": true,
+      "validated": "2026-12-20",
+      "created": "2026-12-20",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "thegreatman",
+      "kind": "solo",
+      "name": "TheGreatMan",
+      "legal": "გურამ ქუმელაშვილი",
+      "regId": "",
+      "city": "თბილისი",
+      "founded": 2001,
+      "size": "",
+      "roles": [
+        "developer"
+      ],
+      "website": "",
+      "country": "",
+      "email": "Guram@TheGreatMan.net",
+      "contact": "",
+      "about": "ვაკეთებ ინდი თამშებს",
+      "aboutEn": "",
+      "logo": "https://avatars.fastly.steamstatic.com/e512db8eb29e24511f275782ea8625e50d47d42f_full.jpg",
+      "links": {
+        "youtube": "https://www.youtube.com/@TheGreatManStudio",
+        "steam": "https://store.steampowered.com/curator/46741089"
+      },
+      "verified": true,
+      "active": true,
+      "validated": "2026-12-20",
+      "created": "2026-12-20",
+      "updated": "2026-12-20"
     }
   ]
 }
