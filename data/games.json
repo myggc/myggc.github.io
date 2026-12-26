@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.md",
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "items": [
     {
       "id": "besos-shawarma",
@@ -330,23 +330,23 @@
         "steam": "https://store.steampowered.com/app/3713680/Plague_Doctor_VS_The_Profane/?curator_clanid=45607140"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/98c2b4439d6f353cbec840e9e717f4dd5567df04/header.jpg?t=1790697490",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/69f6971f1b31b42f598372fdaa9ed96dea3b5c79/page_bg_raw.jpg?t=1790697490",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/98c2b4439d6f353cbec840e9e717f4dd5567df04/header.jpg?t=1798263382",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/69f6971f1b31b42f598372fdaa9ed96dea3b5c79/page_bg_raw.jpg?t=1798263382",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/73adeade3d2c6e960cdf2f2cfdd9bf0e3613ce7a/ss_73adeade3d2c6e960cdf2f2cfdd9bf0e3613ce7a.600x338.jpg?t=1790697490",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/b17d1587d2dfbba5bc6b44923a467e89fac1053f/ss_b17d1587d2dfbba5bc6b44923a467e89fac1053f.600x338.jpg?t=1790697490",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/ee00aecf9365b6bf81f9ec79bf83804f70733e83/ss_ee00aecf9365b6bf81f9ec79bf83804f70733e83.600x338.jpg?t=1790697490"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/f54e0306f568590c8393649e8922e99f2ff3403a/ss_f54e0306f568590c8393649e8922e99f2ff3403a.600x338.jpg?t=1798263382",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/6080714e1f815a09f513081e5ef18710bea1d63e/ss_6080714e1f815a09f513081e5ef18710bea1d63e.600x338.jpg?t=1798263382",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713680/29d9733948b6f2d030aa04fe1fea10c2f7578066/ss_29d9733948b6f2d030aa04fe1fea10c2f7578066.600x338.jpg?t=1798263382"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-09-29T20:47:02.649Z",
+      "parsedAt": "2026-12-26T10:58:30.387Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-09-29"
+      "updated": "2026-12-26"
     },
     {
       "id": "dumbriel-magnificent-adventure-in-hell",
@@ -354,7 +354,7 @@
       "studioId": "madmoa",
       "publisherId": "",
       "status": "upcoming",
-      "releaseDate": "January 2027",
+      "releaseDate": "February 2027",
       "year": 2027,
       "mobile": false,
       "genres": [
@@ -367,30 +367,30 @@
       ],
       "engine": "",
       "price": "",
-      "langs": "English, Japanese, Korean, Simplified Chinese, French, Italian, German, Spanish - Spain, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Spanish - Latin America, Thai, Turkish, Ukrainian, Vietnamese, Georgian, Hindi",
+      "langs": "English, Japanese, Korean, Simplified Chinese, French, Italian, German, Spanish - Spain, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Spanish - Latin America, Thai, Turkish, Ukrainian, Vietnamese, Georgian, Hindi, Traditional Chinese",
       "about": "Dumbriel is a 2D metroidvania action-adventure set in Hell. Play as a clumsy fallen angel in a twisted underworld. Slash, craft, and dodge through deadly arenas, weird monsters, and hellish traps. Die, upgrade, and dive back in.",
       "aboutEn": "",
       "stores": {
         "steam": "https://store.steampowered.com/app/2500690/"
       },
       "art": {
-        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/0d9eb4d1ea21411876857b6883cce6db80fc5d2f/header.jpg?t=1790115148",
-        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/36d50647c47d383fd2b19dc0146b20f0eee236d3/page_bg_raw.jpg?t=1790115148",
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/0d9eb4d1ea21411876857b6883cce6db80fc5d2f/header.jpg?t=1798237673",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/36d50647c47d383fd2b19dc0146b20f0eee236d3/page_bg_raw.jpg?t=1798237673",
         "portrait": "",
         "shots": [
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/7e5061910bb165e86a701b9ec26dcca9273b10fb/ss_7e5061910bb165e86a701b9ec26dcca9273b10fb.600x338.jpg?t=1790115148",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/8578e5e3aa1cab045d7610487f153a7cd5ef676b/ss_8578e5e3aa1cab045d7610487f153a7cd5ef676b.600x338.jpg?t=1790115148",
-          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/adb2bf5b033bb6d5ab9941e67ee2e17017cb74cb/ss_adb2bf5b033bb6d5ab9941e67ee2e17017cb74cb.600x338.jpg?t=1790115148"
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/7e5061910bb165e86a701b9ec26dcca9273b10fb/ss_7e5061910bb165e86a701b9ec26dcca9273b10fb.600x338.jpg?t=1798237673",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/8578e5e3aa1cab045d7610487f153a7cd5ef676b/ss_8578e5e3aa1cab045d7610487f153a7cd5ef676b.600x338.jpg?t=1798237673",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500690/adb2bf5b033bb6d5ab9941e67ee2e17017cb74cb/ss_adb2bf5b033bb6d5ab9941e67ee2e17017cb74cb.600x338.jpg?t=1798237673"
         ]
       },
       "localArt": "",
       "source": "steam",
-      "parsedAt": "2026-09-23T09:18:48.588Z",
+      "parsedAt": "2026-12-26T10:58:31.719Z",
       "verified": true,
       "active": true,
       "validated": "2026-09-06",
       "created": "2026-09-06",
-      "updated": "2026-09-23"
+      "updated": "2026-12-26"
     },
     {
       "id": "mother-dear",
